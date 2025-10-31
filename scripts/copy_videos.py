@@ -23,7 +23,7 @@ ANSI_COLOURS = {
     "RESET": "\033[0m",
 }
 
-SAFE_CHAR_PATTERN = re.compile(r"[^A-Za-zА-Яа-я0-9]+")
+SAFE_CHAR_PATTERN = re.compile(r"[^A-Za-zА-Яа-я0-9 .-]+")
 
 
 def supports_colour() -> bool:
@@ -343,8 +343,17 @@ def render_report(stats: CopyStats) -> None:
     skipped_lessons = [summary for summary in stats.lessons if summary.status == "skipped"]
     failed_lessons = [summary for summary in stats.lessons if summary.status == "failed"]
 
-    subfolders_line = ", ".join(stats.successful_media) or "none"
-    folders_line = ", ".join(stats.successful_lessons) or "none"
+    sorted_subfolders = sorted(stats.successful_media)
+    sorted_folders = sorted(stats.successful_lessons)
+    all_folders_sorted = sorted(summary.folder_name for summary in stats.lessons)
+    not_copied_sorted = sorted(
+        summary.folder_name for summary in stats.lessons if summary.status != "success"
+    )
+
+    subfolders_line = ", ".join(sorted_subfolders) or "none"
+    folders_line = ", ".join(sorted_folders) or "none"
+    not_copied_line = ", ".join(not_copied_sorted) or "none"
+    all_folders_line = ", ".join(all_folders_sorted) or "none"
 
     last_summary = stats.lessons[-1] if stats.lessons else None
     last_folder = last_summary.folder_name if last_summary else "--"
@@ -355,7 +364,9 @@ def render_report(stats: CopyStats) -> None:
     failed_reasons_text = summarise_reasons(stats.lessons, "failed")
 
     LOGGER.info(f"Copied subfolders: '{subfolders_line}' (Duration: {total_duration})")
-    LOGGER.info(f"Lessons copied successfully: '{folders_line}' (Duration: {total_duration})")
+    LOGGER.success(f"Lessons copied successfully: '{folders_line}' (Duration: {total_duration})")
+    LOGGER.error(f"Lessons not copied: '{not_copied_line}' (Duration: {total_duration})")
+    LOGGER.info(f"All lesson folders: '{all_folders_line}' (Duration: {total_duration})")
     LOGGER.info(f"Last processed lesson: '{last_folder}' (Duration: {last_duration})")
     LOGGER.info("=========== COPY SUMMARY ====================")
     LOGGER.info(f"Completed at: {completed_at}")
