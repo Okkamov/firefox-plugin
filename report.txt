@@ -1,0 +1,19 @@
+Сompleted successfully subfolders 'N'{N - folders numbers} (Duration: hh:mm:ss)
+Сompleted successfully folders 'N'{N - folders numbers} (Duration: hh:mm:ss)
+SUCCESS: completed in folder 'NN' {NN - last folder num} (Duration: hh:mm:ss)
+=========== FOLDER PROCESSING COMPLETED ====================
+Completed at: Date Time {Current date and time format hh:mm:ss}
+
+           FOLDER PROCESSING STATISTICS
+============================================================
+📊 General Summary:
+
+   • Total folders found: N
+   • Total subfolders found: N
+   • Folders processed successfully: N {The color of this line is green}
+   • Folders skipped ({причина}): N {The color of this line is yellow}
+   • Folders failed: ({причина}): N {The color of this line is red}
+   • Total execution time: hh:mm:ss
+
+✅ Processing completed!
+============================================================

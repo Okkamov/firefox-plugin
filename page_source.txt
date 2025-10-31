@@ -1,0 +1,4918 @@
+
+
+
+
+
+
+
+<!doctype html>
+<html lang="ru" class="no-js no-touch ">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,minimum-scale=1,initial-scale=1">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+        <meta name="yandex-verification" content="3019a35aeda6b45d" />
+        
+
+        
+            <script type="text/javascript">
+                var html = document.getElementsByTagName('html')[0];
+                html.className = html.className.replace('no-js', '');
+
+                window.React = {};
+                window.metrics = [];
+                window.TEST_ENV = false;
+                window.isSuperuser = false;
+                window.isStaff = false;
+                window.isHeadTeacher = false;
+
+                
+                  window.uId = 371579
+                
+            </script>
+
+            
+        
+
+        
+        
+
+
+    
+        
+
+        
+            <script type="text/javascript">
+                window.DEBUG_COUNTERS = true;
+
+                var yaParams = {
+                    'course_title': 'a',
+                    'ab': 'a',
+                    'features': JSON.parse('{"subscription_genus_basic": true, "main-page-redesign": true, "register-instead-of-start-test": false, "landing-price-mode-switcher": false, "category-catalog-redirect": true, "adblender": true, "greenlight": true, "phone": true, "professions": true, "course_enrol": true, "new_lessons_page": true, "jivosite": false, "course-page-single-screen": true, "right-price": false, "course_page_header_footer_new": true, "submit-application": false, "prof_dev_certificate": false, "assessment-react": true, "new-events-calendar": true, "new-pre-assessment-screen": true, "recommended_courses": true, "tinkoff_payment": true, "payment-page-3-front-refactor": true, "installment-calculator": true, "boomstream-player": true, "finsystems": true, "new-reviews": true}')
+                };
+            </script>
+        
+
+        <!-- MindBox JavaScript SDK --->
+        <script>
+            mindbox = window.mindbox || function() { mindbox.queue.push(arguments); };
+            mindbox.queue = mindbox.queue || [];
+            mindbox('create');
+        </script>
+        <script src="https://api.mindbox.ru/scripts/v1/tracker.js" async></script>
+        <!-- End MindBox JavaScript SDK --->
+
+        <!-- Yandex.Metrika counter -->
+        <script type="text/javascript">
+            (function (ids) {
+                function yamInit(d, w, c, id) {
+                    (w[c] = w[c] || []).push(function () {
+                        try {
+                            const metrika = new Ya.Metrika2({
+                                id: id,
+                                params: window.yaParams || {},
+                                clickmap: true,
+                                trackLinks: true,
+                                accurateTrackBounce: true,
+                                webvisor: true
+                            });
+                            w.yaMetriks.push(metrika);
+                            w['yaCounter' + id] = metrika;
+                        } catch (e) {
+                        }
+                    });
+
+                    var n = d.getElementsByTagName('script')[0],
+                        s = d.createElement('script'),
+                        f = function () {
+                            n.parentNode.insertBefore(s, n);
+                        };
+                    s.type = 'text/javascript';
+                    s.async = true;
+                    s.src = 'https://mc.yandex.ru/metrika/tag.js';
+
+                    if (w.opera == '[object Opera]') {
+                        d.addEventListener('DOMContentLoaded', f, false);
+                    } else {
+                        f();
+                    }
+                }
+
+                window['yaMetriks'] = [];
+
+                (Array.isArray(ids) ? ids : [ids]).forEach(id => {
+                    if (id) {
+                        yamInit(document, window, 'yandex_metrika_callbacks2', id)
+                    }
+                })
+            })([34531570, 82755226, 93715742])
+        </script>
+        <!-- /Yandex.Metrika counter -->
+
+        <script type="text/javascript" id="advcakeAsync">
+            (function (a) {
+                var b = a.createElement('script');
+                b.async = 1;
+                b.src = '//0gs25f.ru/';
+                a = a.getElementsByTagName('script')[0];
+                a.parentNode.insertBefore(b, a)
+            })(document);
+            window.advcake_data = window.advcake_data || [];
+        </script>
+
+        
+            <script>
+                !(function (w, d, t) {
+                    w.TiktokAnalyticsObject = t;
+                    var ttq = (w[t] = w[t] || []);
+                    (ttq.methods = [
+                        'page',
+                        'track',
+                        'identify',
+                        'instances',
+                        'debug',
+                        'on',
+                        'off',
+                        'once',
+                        'ready',
+                        'alias',
+                        'group',
+                        'enableCookie',
+                        'disableCookie'
+                    ]),
+                        (ttq.setAndDefer = function (t, e) {
+                            t[e] = function () {
+                                t.push([e].concat(Array.prototype.slice.call(arguments, 0)));
+                            };
+                        });
+                    for (var i = 0; i < ttq.methods.length; i++)
+                        ttq.setAndDefer(ttq, ttq.methods[i]);
+                    (ttq.instance = function (t) {
+                        for (var e = ttq._i[t] || [], n = 0; n < ttq.methods.length; n++)
+                            ttq.setAndDefer(e, ttq.methods[n]);
+                        return e;
+                    }),
+                        (ttq.load = function (e, n) {
+                            var i = 'https://analytics.tiktok.com/i18n/pixel/events.js';
+                            (ttq._i = ttq._i || {}),
+                                (ttq._i[e] = []),
+                                (ttq._i[e]._u = i),
+                                (ttq._t = ttq._t || {}),
+                                (ttq._t[e] = +new Date()),
+                                (ttq._o = ttq._o || {}),
+                                (ttq._o[e] = n || {});
+                            var o = document.createElement('script');
+                            (o.type = 'text/javascript'),
+                                (o.async = !0),
+                                (o.src = i + '?sdkid=' + e + '&lib=' + t);
+                            var a = document.getElementsByTagName('script')[0];
+                            a.parentNode.insertBefore(o, a);
+                        });
+
+                    ttq.load("C4IDL5C17T561FR1EMKG");
+                    ttq.page();
+                })(window, document, 'ttq');
+            </script>
+        
+
+        
+            <script>
+                window.vkAsyncInit = function () {
+                    VK.Retargeting.Init("VK-RTRG-410987-bLXUv");
+                    VK.Retargeting.Hit();
+                }
+            </script>
+            <script src="//vk.com/js/api/openapi.js?159" async></script>
+            <noscript>
+                <img src="https://vk.com/rtrg?p=VK-RTRG-410987-bLXUv"
+                     style="position:fixed; left:-999px;" alt="" />
+            </noscript>
+        
+
+        
+            <!-- rick.ai/q -->
+            <script type="text/javascript">
+                (function(e) {
+                    var t = e.createElement("script");
+                    t.src = "https://store-b2b.ru/tag.js?id=wsse7xcbtr07r1";
+                    t.type = "module";
+                    t.async = true;
+                    t.crossorigin = "anonymous";
+                    e.head.appendChild(t)
+                })(document)
+            </script>
+            <script type="text/javascript" nomodule src="https://store-b2b.ru/tag.js?id=wsse7xcbtr07r1&nomodule"></script>
+            <!-- end rick.ai/q -->
+        
+
+        
+            <script type="text/javascript">
+                !(function (n, e, t, r, a, s) {
+                  function i(n, r) {
+                    const a = e.createElement(t),
+                      s = e.getElementsByTagName(t)[0];
+                    (a.async = 1),
+                      (a.src = n),
+                      (a.onerror = r),
+                      s.parentNode.insertBefore(a, s);
+                  }
+                  (n.SalesNinja = ['init', 'start', 'onPersonalization', 'reachGoal'].reduce(
+                    (e, t) => {
+                      return (
+                        (e[t] = function () {
+                          const e = Array.prototype.slice.call(arguments);
+                          e.unshift(t), n[r].apply(0, e);
+                        }),
+                        e
+                      );
+                    },
+                    { k: r, ready: !1 }
+                  )),
+                    (n[r] = function () {
+                      let e,
+                        t,
+                        a = new Promise((n, r) => {
+                          (e = n), (t = r);
+                        });
+                      return (
+                        (n[r].r = n[r].r || []).push({ s: e, f: t }),
+                        (n[r].c = n[r].c || []).push(arguments),
+                        a
+                      );
+                    }),
+                    i(a, () => {
+                      i(s);
+                    });
+                })(
+                  window,
+                  document,
+                  'script',
+                  'ninja',
+                  'https://cdn.sales-ninja.me/userBundle.js',
+                  'https://bundle.sales-ninja.me/userBundle.js'
+                );
+                ninja('init', 'c20cc0ff-6d2f-42ac-9b66-1103c735a13a');
+                ninja('start');
+            </script>
+        
+
+        
+            <script type="text/javascript">
+                window.TMR_PIXEL_ID = 3316675;
+                var _tmr = window._tmr || (window._tmr = []);
+                _tmr.push({id: "3316675", type: "pageView", start: (new Date()).getTime()});
+                (function (d, w, id) {
+                  if (d.getElementById(id)) return;
+                  var ts = d.createElement("script"); ts.type = "text/javascript"; ts.async = true; ts.id = id;
+                  ts.src = "https://top-fwz1.mail.ru/js/code.js";
+                  var f = function () {var s = d.getElementsByTagName("script")[0]; s.parentNode.insertBefore(ts, s);};
+                  if (w.opera == "[object Opera]") { d.addEventListener("DOMContentLoaded", f, false); } else { f(); }
+                })(document, window, "tmr-code");
+            </script>
+            <noscript>
+                <div>
+                    <img src="https://top-fwz1.mail.ru/counter?id=3316675;js=na"
+                         style="position:absolute;left:-9999px;" alt="Top.Mail.Ru" />
+                </div>
+            </noscript>
+        
+
+        <!-- Pixel Tag Code -->
+        <script type="text/javascript">
+          (function (t, l, g, r, m) {
+            t[g] ||
+              ((g = t[g] =
+                function () {
+                  g.run ? g.run.apply(g, arguments) : g.queue.push(arguments);
+                }),
+              (g.queue = []),
+              (t = l.createElement(r)),
+              (t.async = !0),
+              (t.src = m),
+              (l = l.getElementsByTagName(r)[0]),
+              l.parentNode.insertBefore(t, l));
+          })(window, document, 'tgp', 'script', 'https://telegram.org/js/pixel.js');
+          tgp('init', '4bxSybss');
+        </script>
+        <!-- End Pixel Tag Code -->
+
+        
+
+        <!-- GTM is no more -->
+    
+
+
+
+        <link rel="canonical" href="https://otus.ru/learning/441514/"/>
+        
+
+        <title>Мои курсы — Дизайн сетей ЦОД | OTUS</title>
+
+        <meta property="og:type" content="website"/>
+        <meta property="og:url" content="https://otus.ru/learning/441514/"/>
+
+        <meta property="og:title" content="Мои курсы — Дизайн сетей ЦОД | OTUS">
+        <meta property="og:description" content="Профессиональные онлайн курсы для разработчиков">
+        <meta name="description" content="Профессиональные онлайн курсы для разработчиков">
+
+        <meta property="og:site_name" content="Otus">
+        <meta property="fb:app_id" content="486413851704844"/>
+
+        
+            <meta property="og:image" content="/static/img/favicons/android-chrome-537x240.jpg?nocache">
+            
+                <meta property="og:image:width" content="537">
+            
+            
+                <meta property="og:image:height" content="240">
+            
+            <link href="/static/img/favicons/android-chrome-537x240.jpg" rel="image_src"/>
+            <meta property="vk:image" content="/static/img/favicons/android-chrome-537x240.jpg">
+        
+
+        <link href="/static/img/favicons/apple-touch-icon.png" rel="apple-touch-icon"/>
+        <link href="/static/img/favicons/apple-touch-icon-57x57.png" sizes="57x57" rel="apple-touch-icon"/>
+        <link href="/static/img/favicons/apple-touch-icon-60x60.png" sizes="60x60" rel="apple-touch-icon"/>
+        <link href="/static/img/favicons/apple-touch-icon-72x72.png" sizes="72x72" rel="apple-touch-icon"/>
+        <link href="/static/img/favicons/apple-touch-icon-76x76.png" sizes="76x76" rel="apple-touch-icon"/>
+        <link href="/static/img/favicons/apple-touch-icon-114x114.png" sizes="114x114" rel="apple-touch-icon"/>
+        <link href="/static/img/favicons/apple-touch-icon-120x120.png" sizes="120x120" rel="apple-touch-icon"/>
+        <link href="/static/img/favicons/apple-touch-icon-144x144.png" sizes="144x144" rel="apple-touch-icon"/>
+        <link href="/static/img/favicons/apple-touch-icon-152x152.png" sizes="152x152" rel="apple-touch-icon"/>
+        <link href="/static/img/favicons/apple-touch-icon-180x180.png" sizes="180x180" rel="apple-touch-icon"/>
+        
+
+        <link type="image/png" href="/static/img/favicons/favicon-32x32.png" sizes="32x32" rel="icon"/>
+        <link type="image/png" href="/static/img/favicons/favicon-16x16.png" sizes="16x16" rel="icon"/>
+        <link type="image/x-icon" href="/static/img/favicons/favicon.ico" rel="shortcut icon"/>
+        <link rel="mask-icon" href="/static/img/favicons/safari-pinned-tab.svg" color="#000000"/>
+
+        <meta name="msapplication-TileColor" content="#ffffff">
+        <meta name="msapplication-TileImage" content="/static/img/favicons/mstile-144x144.png">
+        <meta name="theme-color" content="#FFFFFF"/>
+
+        <link rel="manifest" href="/manifest.json" crossorigin="use-credentials">
+
+        
+            <meta name="sw" content="https://otus.ru/static/js/service-worker.8ed2b.js"/>
+        
+        <meta name="csrf" id="meta-csrf" content="gq23xRgf9Wcei4U3CeTdY3jhDX68kUPbIQ9mOVoUEO4rWwyZfLpC4udGScB7gYZp"/>
+        <meta name="auth" content="true"/>
+        <meta name="phone_confirmed" content="true"/>
+        <meta name="next" content='{"value": "/learning/441514/"}'/>
+        
+        
+
+        
+    
+            
+                <link href="https://otus.ru/static/css/vendor.react.dd7f4.css" rel="stylesheet" />
+<link href="https://otus.ru/static/css/vendor.common.5ac2f.css" rel="stylesheet" />
+<link href="https://otus.ru/static/css/otus-react:header-search.37c7a.css" rel="stylesheet" />
+                <link href="https://otus.ru/static/css/fonts.211eb.css" rel="stylesheet" />
+                <link href="https://otus.ru/static/css/otus-icons.e3e2d.css" rel="stylesheet" />
+                
+                    <link href="https://otus.ru/static/css/vendor.common.5ac2f.css" rel="stylesheet" />
+<link href="https://otus.ru/static/css/vendor.otus-scss.a6852.css" rel="stylesheet" />
+<link href="https://otus.ru/static/css/otus-scss.42ceb.css" rel="stylesheet" />
+                
+                
+            
+        
+    <link href="https://otus.ru/static/css/vendor.react.dd7f4.css" rel="stylesheet" />
+<link href="https://otus.ru/static/css/vendor.common.5ac2f.css" rel="stylesheet" />
+<link href="https://otus.ru/static/css/otus-react:student-homework.26540.css" rel="stylesheet" />
+    <link href="https://otus.ru/static/css/vendor.common.5ac2f.css" rel="stylesheet" />
+<script src="https://otus.ru/static/js/vendor.common.2ae83.js" ></script>
+<link href="https://otus.ru/static/css/otus-two-scss.2ddf4.css" rel="stylesheet" />
+<script src="https://otus.ru/static/js/otus-two-scss.56635.js" ></script>
+
+    </head>
+    <body class="  body-header3">
+        <script type="application/ld+json">
+            {
+              "@context" : "http://schema.org",
+              "@type" : "Organization",
+              "name" : "OTUS",
+              "url" : "https://otus.ru",
+              "logo": "https://otus.ru/static/img/favicons/apple-touch-icon-180x180.png",
+              "sameAs": [
+                "",
+                "https://www.youtube.com/channel/UCetgtvy93o3i3CvyGXKFU3g",
+                "https://www.instagram.com/otus.ru/"
+              ],
+              "contactPoint": [
+                {
+                    "@type": "ContactPoint",
+                    "telephone": "+7-499-938-92-02",
+                    "contactType": "customer service",
+                    "areaServed": "RU"
+                }
+              ]
+            }
+        </script>
+        <!-- TODO FIXME DRY -->>
+<script
+    src="https://smartcaptcha.yandexcloud.net/captcha.js?render=onload&onload=smartCaptchaInit"
+  defer
+></script>
+
+<script>
+    function smartCaptchaInit() {
+        const sitekey = 'ysc1_cM9ClhSx0kwuG9QxSMfFmxHnC1gsW7Axbyddkmzref6982c0';
+        const test = false;
+
+        if (!window.smartCaptcha || !sitekey) {
+            return;
+        }
+
+        const widgetId = window.smartCaptcha.render('captcha-container', {
+            sitekey,
+            invisible: true,
+            test,
+            hideShield: true,
+        });
+
+    }
+</script>
+
+<div id="captcha-container"></div>
+
+        <script src="https://otus.ru/js-18n"></script>
+        <script>
+            window.texts = {
+                companyEmail: "help@otus.ru",
+                separateQuestionCount: " из "
+            }
+            
+            window.language = 'ru-ru'
+            
+                window.config = {
+                    isEnablePhoneConfirm: true
+                }
+            
+            
+        </script>
+        
+            <script src="https://otus.ru/js-18n"></script>
+            <script>
+                window.texts = {
+                    companyEmail: "help@otus.ru",
+                    separateQuestionCount: " из "
+                }
+                
+                window.language = 'ru-ru'
+            </script>
+        
+        
+        <div class="body-wrapper">
+            <div class="body body_header3 drawer  drawer--right  ">
+                
+                    
+                        
+                            
+
+
+
+
+    
+        <div class="before-header" style="background: linear-gradient(90deg,#a64fc5,#4f54e6);">
+    <div class="container">
+        <div class="before-header__text inline-block" style="display: inline-block; padding-bottom: 0; margin-right: 15px;">
+      🎃Хэллоуин в Отус! <br/>
+ -10% на все курсы октября и подписку до 29.10 →
+<br/>
+        </div>
+        <div class="show-md" style="width: 100%;">
+            <a href="https://otus.ru/catalog/courses/?utm_source=banner&utm_medium=internal" rel="nofollow noreferrer noopener" target="_blank" style="margin-top: 10px;" class="inline-block button button_red-stripe js-event-click" data-event="summer" data-data="">Выбрать курс</a>
+        </div>
+        <a href="https://otus.ru/catalog/courses/?utm_source=banner&utm_medium=internal&utm_campaign=otus&utm_term=oct2025" rel="nofollow noreferrer noopener" target="_blank" class="inline-block button button_red-stripe hide-md js-event-click" data-event="summer" data-data="">Выбрать курс</a>
+    </div>
+</div>
+    
+
+
+                        
+                        
+                            
+
+<header class="header3 js-header3">
+  <div class="header3__container">
+    <a class="header3__logo" href="/">
+      <img
+        class="header3__logo-img"
+        
+          src="/static/img/logos/logo-2022-without-text.svg"
+        
+        
+        width="82"
+        height="42"
+        alt="Logo"
+      />
+    </a>
+    <nav class="header3__nav">
+      <div id="headerSearch" class="header3__nav-item header3__nav-item-search">
+  <div class="header-search-icon">
+    <svg
+      class="header-search-icon__icon"
+      viewBox="0 0 24 24"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <circle
+        cx="11.767"
+        cy="11.767"
+        r="8.989"
+        stroke="currentColor"
+        stroke-width="1.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      ></circle>
+      <path
+        d="M18.018 18.485 21.542 22"
+        stroke="currentColor"
+        stroke-width="1.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      ></path>
+    </svg>
+  </div>
+</div>
+ 
+      
+  
+  
+    
+    
+  <div data-name="learning" class="header3__nav-item js-header3-popup-trigger header3__nav-item_only-desktop header3__nav-item_with-hover " >
+    
+  <span title="Обучение" class="header3__nav-item-arrow-title">Обучение</span>
+  <div class="header3__nav-item-arrow-container js-header3-popup-arrow">
+    <svg
+      width="10"
+      height="5"
+      viewBox="0 0 10 5"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+      class="header3__nav-item-arrow"
+    >
+      <path
+        fill-rule="evenodd"
+        clip-rule="evenodd"
+        d="M1.10067 0.378818C1.29593 0.183556 1.61251 0.183555 1.80778 0.378818L5.00023 3.57127L8.19272 0.378777C8.38798 0.183515 8.70457 0.183515 8.89983 0.378777C9.09509 0.574039 9.09509 0.890622 8.89983 1.08588L5.3643 4.62142C5.26426 4.72146 5.13237 4.77024 5.00127 4.76777C4.8695 4.77079 4.73676 4.72202 4.6362 4.62146L1.10067 1.08592C0.905408 0.890663 0.905408 0.57408 1.10067 0.378818Z"
+        fill="currentColor"
+      ></path>
+    </svg>
+  </div>
+
+    
+  </div>
+  
+  
+    
+  
+    
+      <div class="header3__nav-item-popup-wrapper js-header3-popup" data-name="learning" style="display: none;">
+        <div class="header3__nav-item-popup-container js-header3-popup-container">
+          <div class="header3__nav-item-popup-content">
+  
+
+
+  
+
+<div class="header3__user-courses header3__user-courses-nav">
+  
+  <a class="header3__user-courses-title" href="/learning/">Мои курсы</a>
+
+  
+  
+
+  
+    
+      
+      
+    
+    <a
+  class="header3__user-courses-link "
+  href="/learning/278404/"
+>
+  <span class="header3__user-courses-link-text">C++ Developer. Professional</span>
+</a>
+  
+    
+      
+      
+    
+    <a
+  class="header3__user-courses-link "
+  href="/learning/438301/"
+>
+  <span class="header3__user-courses-link-text">Kotlin QA Engineer</span>
+</a>
+  
+    
+      
+      
+    
+    <a
+  class="header3__user-courses-link "
+  href="/learning/438304/"
+>
+  <span class="header3__user-courses-link-text">Автоматизированное тестирование веб-сервисов на Go</span>
+</a>
+  
+    
+      
+      
+    
+    <a
+  class="header3__user-courses-link "
+  href="/learning/441509/"
+>
+  <span class="header3__user-courses-link-text">SRE практики и инструменты</span>
+</a>
+  
+
+  
+    
+    
+    <a
+  class="header3__user-courses-link header3__user-courses-link_bold"
+  href="/learning/"
+>
+  <span class="header3__user-courses-link-text">Показать все (26)</span>
+</a>
+  
+</div>
+
+
+
+<div class="header3__nav-column">
+  
+  
+  
+    
+  <div>
+    <p class="header3__nav-section-title ">Все курсы</p>
+    
+  <div class="header3__nav-section-items header3__nav-section-items_learning header3__nav-section-items_learning_rows-8">
+    
+        
+          <a
+            class="header3__nav-section-item"
+            href="/categories/programming/"
+          >
+            Программирование (113)
+          </a>
+        
+    
+        
+          <a
+            class="header3__nav-section-item"
+            href="/categories/architecture/"
+          >
+            Архитектура (17)
+          </a>
+        
+    
+        
+          <a
+            class="header3__nav-section-item"
+            href="/categories/data-science/"
+          >
+            Data Science (28)
+          </a>
+        
+    
+        
+          <a
+            class="header3__nav-section-item"
+            href="/categories/operations/"
+          >
+            Инфраструктура (57)
+          </a>
+        
+    
+        
+          <a
+            class="header3__nav-section-item"
+            href="/categories/gamedev/"
+          >
+            GameDev (10)
+          </a>
+        
+    
+        
+          <a
+            class="header3__nav-section-item"
+            href="/categories/information-security-courses/"
+          >
+            Безопасность (15)
+          </a>
+        
+    
+        
+          <a
+            class="header3__nav-section-item"
+            href="/categories/marketing-business/"
+          >
+            Управление (39)
+          </a>
+        
+    
+        
+          <a
+            class="header3__nav-section-item"
+            href="/categories/analytics/"
+          >
+            Аналитика и анализ (23)
+          </a>
+        
+    
+        
+          <a
+            class="header3__nav-section-item"
+            href="/categories/business-product/"
+          >
+            Бизнес и продукт в IT (24)
+          </a>
+        
+    
+        
+          <a
+            class="header3__nav-section-item"
+            href="/categories/testing/"
+          >
+            Тестирование (12)
+          </a>
+        
+    
+        
+          <a
+            class="header3__nav-section-item"
+            href="/categories/it-bez-programmirovanija/"
+          >
+            IT без программирования (15)
+          </a>
+        
+    
+        
+          <a
+            class="header3__nav-section-item"
+            href="/categories/import-substitution/"
+          >
+            Импортозамещение (15)
+          </a>
+        
+    
+        
+          <a
+            class="header3__nav-section-item"
+            href="/categories/corporate/"
+          >
+            Корпоративные курсы (27)
+          </a>
+        
+    
+
+    
+        <a
+          class="header3__nav-section-item"
+          href="/categories/spec/"
+        >
+          Специализации (13)
+        </a>
+    
+
+    
+        <a
+          class="header3__nav-section-item"
+          href="/categories/online/"
+        >
+          Подготовительные курсы (14)
+        </a>
+    
+    </div>
+
+  </div>
+
+  
+
+
+</div>
+
+  <div class="header3__nav-column">
+    
+  
+    
+  <div>
+    <p class="header3__nav-section-title ">События</p>
+    
+      <div class="header3__nav-section-items  ">
+        
+  
+  <a
+    class="header3__nav-section-item"
+    href="/lessons/calendar/2025/"
+  >
+    Календарь запуска курсов
+  </a>
+
+  <a
+    class="header3__nav-section-item"
+    href="/events/near/"
+  >
+    Календарь мероприятий
+  </a>
+
+      </div>
+    
+  </div>
+
+  
+
+
+    
+  
+    
+  <div>
+    <p class="header3__nav-section-title ">Другое</p>
+    
+      <div class="header3__nav-section-items  ">
+        
+    <a
+      class="header3__nav-section-item header3__nav-section-item_bold"
+      href="/subscription"
+    >
+      Подписка на курсы
+    </a>
+    <a
+      class="header3__nav-section-item"
+      href="/tests"
+    >
+      Проверьте свои знания
+    </a>
+
+      </div>
+    
+  </div>
+
+  
+
+
+  </div>
+
+
+
+
+</div>
+          <svg
+  class="header3__nav-item-popup-figure"
+  viewBox="0 0 600 600"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+>
+  <path
+    d="M125.573 140.619C131.659 71.6017 210.245 34.9562 267.027 74.6573L553.942 275.262C610.723 314.962 603.117 401.233 540.247 430.55L222.58 578.681C159.71 607.997 88.7344 558.37 94.8204 489.355L125.573 140.619Z"
+    stroke="#eaeaea"
+    class="header3__nav-item-popup-figure-spinner"
+  ></path>
+  <path
+    d="M148.472 246.647C133.624 191.005 184.615 140.013 240.257 154.862L519.856 229.476C575.498 244.325 594.059 313.877 553.266 354.67L348.281 559.656C307.488 600.449 237.935 581.888 223.087 526.246L148.472 246.647Z"
+    fill="url(#paint0_linear-learning)"
+  ></path>
+  <defs>
+    <linearGradient
+      id="paint0_linear-learning"
+      x1="128.696"
+      y1="395.739"
+      x2="443.538"
+      y2="180.173"
+      gradientUnits="userSpaceOnUse"
+    >
+      <stop stop-color="#f9f9f9"></stop>
+      <stop offset="1" stop-color="#EBEBEB"></stop>
+    </linearGradient>
+  </defs>
+</svg>
+
+        </div>
+      </div>
+    
+  
+
+  
+
+
+
+  
+
+ 
+      
+  
+  
+    
+    
+  <div data-name="info" class="header3__nav-item js-header3-popup-trigger header3__nav-item_only-desktop header3__nav-item_with-hover " >
+    
+  <span title="Информация" class="header3__nav-item-arrow-title">Информация</span>
+  <div class="header3__nav-item-arrow-container js-header3-popup-arrow">
+    <svg
+      width="10"
+      height="5"
+      viewBox="0 0 10 5"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+      class="header3__nav-item-arrow"
+    >
+      <path
+        fill-rule="evenodd"
+        clip-rule="evenodd"
+        d="M1.10067 0.378818C1.29593 0.183556 1.61251 0.183555 1.80778 0.378818L5.00023 3.57127L8.19272 0.378777C8.38798 0.183515 8.70457 0.183515 8.89983 0.378777C9.09509 0.574039 9.09509 0.890622 8.89983 1.08588L5.3643 4.62142C5.26426 4.72146 5.13237 4.77024 5.00127 4.76777C4.8695 4.77079 4.73676 4.72202 4.6362 4.62146L1.10067 1.08592C0.905408 0.890663 0.905408 0.57408 1.10067 0.378818Z"
+        fill="currentColor"
+      ></path>
+    </svg>
+  </div>
+
+    
+  </div>
+  
+  
+    
+  
+    
+      <div class="header3__nav-item-popup-wrapper js-header3-popup" data-name="info" style="display: none;">
+        <div class="header3__nav-item-popup-container js-header3-popup-container">
+          <div class="header3__nav-item-popup-content">
+    <div class="header3__nav-column">
+  
+  
+  
+    
+  <div>
+    <p class="header3__nav-section-title ">OTUS</p>
+    
+      <div class="header3__nav-section-items  ">
+        
+  
+    <a
+      class="header3__nav-section-item"
+      href="/about"
+    >
+      О компании
+    </a>
+
+    <a
+      class="header3__nav-section-item"
+      href="/smi/"
+    >
+      СМИ о нас
+    </a>
+
+    <a
+      class="header3__nav-section-item   js-stats"
+      href="/journal/"
+      target="_blank"
+      rel="noreferrer nofollow"
+      data-event="header;click_otus_journal"
+      data-goal="click_otus_journal"
+    >
+      OTUS Журнал
+    </a>
+
+    <a
+      class="header3__nav-section-item"
+      href="https://direct.otus.ru/"
+      target="_blank"
+      rel="noreferrer nofollow"
+    >
+      OTUS Директ
+    </a>
+
+    <a
+      class="header3__nav-section-item"
+      href="/legal/common/"
+    >
+      Сведения об образовательной организации
+    </a>
+  
+
+  <a
+    class="header3__nav-section-item"
+    href="/contacts/"
+  >
+    Контактная информация
+  </a>
+
+      </div>
+    
+  </div>
+
+  
+
+
+</div>
+<div class="header3__nav-column">
+  
+  
+  
+    
+  <div>
+    <p class="header3__nav-section-title ">Студентам</p>
+    
+      <div class="header3__nav-section-items  ">
+        
+  <a
+    class="header3__nav-section-item"
+    href="/reviews"
+  >
+    Отзывы
+  </a>
+
+  
+    <a
+      class="header3__nav-section-item"
+      target="_blank"
+      href="https://landing.otus.ru/about-otus"
+    >
+      Как выбрать курс
+    </a>
+    <a
+      class="header3__nav-section-item"
+      target="_blank"
+      href="https://landing.otus.ru/gallery"
+    >
+      Истории выпускников
+    </a>
+  
+
+  <a
+    class="header3__nav-section-item"
+    href="/instructors/"
+  >
+    Наши преподаватели
+  </a>
+
+  
+    <a
+      class="header3__nav-section-item"
+      href="/about/loyalty/"
+    >
+      Программа лояльности
+    </a>
+
+    <a
+      class="header3__nav-section-item"
+      href="/faq/"
+    >
+      Вопросы и ответы
+    </a>
+  
+
+      </div>
+    
+  </div>
+
+  
+
+
+</div>
+<div class="header3__nav-column">
+  
+  
+    
+  <div>
+    <p class="header3__nav-section-title ">B2B</p>
+    
+      <div class="header3__nav-section-items  ">
+        
+  <a
+    class="header3__nav-section-item"
+    href="/uslugi-kompaniyam/"
+  >
+    Услуги компаниям
+  </a>
+
+  
+    <a
+      class="header3__nav-section-item"
+      href="/corporate_program/"
+    >
+      Партнерские программы
+    </a>
+
+    <a
+      class="header3__nav-section-item"
+      href="/employers/all/"
+    >
+      Наши партнеры
+    </a>
+  
+
+      </div>
+    
+  </div>
+
+  
+
+
+</div>
+<div class="header3__nav-column">
+  
+  
+  
+    
+  <div>
+    <p class="header3__nav-section-title ">Преподавателям</p>
+    
+      <div class="header3__nav-section-items  ">
+        
+  <a
+    class="header3__nav-section-item"
+    href="/teach/"
+  >
+    Стать преподавателем
+  </a>
+
+  <a
+    class="header3__nav-section-item"
+    href="/instructors/"
+  >
+    Наши преподаватели
+  </a>
+
+  
+    <a
+      class="header3__nav-section-item"
+      href="/nest/dlja-prepodavatelej/"
+    >
+      База знаний
+    </a>
+  
+
+      </div>
+    
+  </div>
+
+  
+
+
+</div>
+
+</div>
+          <svg
+  class="header3__nav-item-popup-figure"
+  viewBox="0 0 600 600"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+>
+  <path
+    d="M125.573 140.619C131.659 71.6017 210.245 34.9562 267.027 74.6573L553.942 275.262C610.723 314.962 603.117 401.233 540.247 430.55L222.58 578.681C159.71 607.997 88.7344 558.37 94.8204 489.355L125.573 140.619Z"
+    stroke="#eaeaea"
+    class="header3__nav-item-popup-figure-spinner"
+  ></path>
+  <path
+    d="M148.472 246.647C133.624 191.005 184.615 140.013 240.257 154.862L519.856 229.476C575.498 244.325 594.059 313.877 553.266 354.67L348.281 559.656C307.488 600.449 237.935 581.888 223.087 526.246L148.472 246.647Z"
+    fill="url(#paint0_linear-info)"
+  ></path>
+  <defs>
+    <linearGradient
+      id="paint0_linear-info"
+      x1="128.696"
+      y1="395.739"
+      x2="443.538"
+      y2="180.173"
+      gradientUnits="userSpaceOnUse"
+    >
+      <stop stop-color="#f9f9f9"></stop>
+      <stop offset="1" stop-color="#EBEBEB"></stop>
+    </linearGradient>
+  </defs>
+</svg>
+
+        </div>
+      </div>
+    
+  
+
+  
+
+
+
+  
+
+
+      
+        
+        <a class="header3__nav-item header3__nav-item-learning" href="/learning/">
+          Мое обучение
+        </a>
+      
+    </nav>
+    <div class="header3__nav header3__nav_right">
+      
+        
+
+
+    
+  
+    
+  <div data-name="notifications" class="header3__nav-item js-header3-popup-trigger   header3__user-notifications-wrapper" >
+    
+    <div class="header3__user-notifications-icon header3__user-notifications-icon_new">
+      <svg
+        width="24"
+        height="25"
+        viewBox="0 0 24 25"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="m17.903 9.351-4.444 3.613c-.84.666-2.02.666-2.86 0L6.12 9.351"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        ></path>
+        <path
+          clip-rule="evenodd"
+          d="M16.909 21.5C19.95 21.508 22 19.01 22 15.938V9.07c0-3.071-2.05-5.57-5.091-5.57H7.09C4.05 3.5 2 5.999 2 9.07v6.868c0 3.071 2.05 5.57 5.091 5.562h9.818Z"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        ></path>
+      </svg>
+    </div>
+    <span class="header3__user-notifications-count">128</span>
+
+    
+  
+  
+  
+  
+    
+<div
+  data-name="notifications"
+  data-max="true"
+  class="header3__user-info-popup header3__user-info-popup-notifications js-notifications js-header3-popup"
+  style="display: none;"
+>
+  
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="b92cf2fddaa3a351cb8aa1130b7e5a482af4a43c"
+      data-id="None"
+      href="https://otus.ru/lessons/cto/#event-6357"
+    >
+      <p class="header3__user-info-popup-notification-date">Сегодня в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">28 октября в 20:00
+Открытый вебинар по курсу «CTO / Технический директор»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="422e8bad6f3e54faa8203369cf3bb09e83300f8f"
+      data-id="None"
+      href="https://otus.ru/lessons/sa-ba-specialization-course/#event-6378"
+    >
+      <p class="header3__user-info-popup-notification-date">Сегодня в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">28 октября в 20:00
+Открытый вебинар по курсу «Системный и бизнес-анализ»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="99c279a435e176f191bc78a609edea763a68411a"
+      data-id="None"
+      href="https://otus.ru/lessons/ml-basic/#event-6392"
+    >
+      <p class="header3__user-info-popup-notification-date">Сегодня в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">28 октября в 20:00
+Открытый вебинар по курсу «Machine Learning. Basic»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="592c5f071e3467a529457c8ea41c4aac89839c9d"
+      data-id="None"
+      href="https://otus.ru/lessons/react/#event-6406"
+    >
+      <p class="header3__user-info-popup-notification-date">Сегодня в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">28 октября в 20:00
+Открытый вебинар по курсу «React.js Developer»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="daaa5d76d4a2aa0b5af227371363eaf66a094e21"
+      data-id="None"
+      href="https://otus.ru/lessons/linux-hl/#event-6461"
+    >
+      <p class="header3__user-info-popup-notification-date">Сегодня в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">28 октября в 20:00
+Открытый вебинар по курсу «Инфраструктура высоконагруженных систем»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="001cf8319871399baf39c766215d3c90c4e9b5ed"
+      data-id="None"
+      href="https://otus.ru/lessons/unity-professional/#event-6464"
+    >
+      <p class="header3__user-info-popup-notification-date">Сегодня в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">28 октября в 20:00
+Открытый вебинар по курсу «Unity Game Developer. Professional»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="f455009935a6510e79582192f3184c348818ebc2"
+      data-id="None"
+      href="https://otus.ru/lessons/software-architect/#event-6386"
+    >
+      <p class="header3__user-info-popup-notification-date">Завтра в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">29 октября в 20:00
+Открытый вебинар по курсу «Software Architect»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="097e76722e1672c18d00970098d91e69c5886020"
+      data-id="None"
+      href="https://otus.ru/lessons/information-security/#event-6411"
+    >
+      <p class="header3__user-info-popup-notification-date">Завтра в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">29 октября в 20:00
+Открытый вебинар по курсу «Информационная безопасность. Basic»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="d94e0fddc0488f53697d59714de2993e5d894f37"
+      data-id="None"
+      href="https://otus.ru/lessons/javaspring/#event-6414"
+    >
+      <p class="header3__user-info-popup-notification-date">Завтра в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">29 октября в 20:00
+Открытый вебинар по курсу «Разработчик на Spring Framework»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="62fb5384519a74cca7a8ccb4d7c3736d85ccf199"
+      data-id="None"
+      href="https://otus.ru/lessons/kafka/#event-6448"
+    >
+      <p class="header3__user-info-popup-notification-date">Завтра в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">29 октября в 20:00
+Открытый вебинар по курсу «Apache Kafka»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="7d42e91e1950f5d131d8f8c8c9670acca88613dc"
+      data-id="None"
+      href="https://otus.ru/lessons/python-specialization/#event-6456"
+    >
+      <p class="header3__user-info-popup-notification-date">Завтра в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">29 октября в 20:00
+Открытый вебинар по курсу «Python Developer»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="d29d34bcfb92416cf418351838f2a1497f28eeb2"
+      data-id="None"
+      href="https://otus.ru/lessons/angular-developer/#event-6490"
+    >
+      <p class="header3__user-info-popup-notification-date">Завтра в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">29 октября в 20:00
+Открытый вебинар по курсу «Angular Developer»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="77c2d66a8c2d999c18257b1b51f2abf8688fcb06"
+      data-id="None"
+      href="https://otus.ru/lessons/network_design/#event-6493"
+    >
+      <p class="header3__user-info-popup-notification-date">Завтра в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">29 октября в 20:00
+Открытый вебинар по курсу «Дизайн сетей ЦОД»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="4b4e04ac5d88d1d758beb042345d01c74a7657d6"
+      data-id="None"
+      href="https://otus.ru/lessons/qajs/#event-6425"
+    >
+      <p class="header3__user-info-popup-notification-date">30.10.2025 в 19:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">30 октября в 19:00
+Открытый вебинар по курсу «JavaScript QA Engineer»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="5c7f60e93a3640e731a27a5d93c9d365d62d481b"
+      data-id="None"
+      href="https://otus.ru/lessons/togaf/#event-6453"
+    >
+      <p class="header3__user-info-popup-notification-date">30.10.2025 в 19:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">30 октября в 19:00
+Открытый вебинар по курсу «Архитектура корпорации. Togaf 10»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="bebd807f8418d88e335025afad92b7fc076ac26f"
+      data-id="None"
+      href="https://otus.ru/lessons/system-analyst-specialization/#event-6375"
+    >
+      <p class="header3__user-info-popup-notification-date">30.10.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">30 октября в 20:00
+Открытый вебинар по курсу «Системный аналитик»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="d45033762fc53f96e1e94e90041a178906a9fd52"
+      data-id="None"
+      href="https://otus.ru/lessons/nlp-advanced/#event-6395"
+    >
+      <p class="header3__user-info-popup-notification-date">30.10.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">30 октября в 20:00
+Открытый вебинар по курсу «NLP. Advanced»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="9458ffacc7e0d2f09f2895fb6c158b485287eab3"
+      data-id="None"
+      href="https://otus.ru/lessons/devsecops/#event-6403"
+    >
+      <p class="header3__user-info-popup-notification-date">30.10.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">30 октября в 20:00
+Открытый вебинар по курсу «Внедрение и работа в DevSecOps»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="f56d67907dd5b7e8f2b7269ff89cb7475c042e97"
+      data-id="None"
+      href="https://otus.ru/lessons/siem/#event-6408"
+    >
+      <p class="header3__user-info-popup-notification-date">30.10.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">30 октября в 20:00
+Открытый вебинар по курсу «Специалист по внедрению SIEM»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="8d89391ff310b395bb80ac56494d8d83c975aea9"
+      data-id="None"
+      href="https://otus.ru/lessons/sre/#event-6433"
+    >
+      <p class="header3__user-info-popup-notification-date">30.10.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">30 октября в 20:00
+Открытый вебинар по курсу «SRE практики и инструменты»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="cf238787d31d5b725473975144873e22f79c5e5e"
+      data-id="None"
+      href="https://otus.ru/lessons/setevoy-inzhener-basic/#event-6459"
+    >
+      <p class="header3__user-info-popup-notification-date">30.10.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">30 октября в 20:00
+Открытый вебинар по курсу «Network Engineer. Basic»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="b4796aeab8665bb1a8aedc9f82900dc5583c429a"
+      data-id="None"
+      href="https://otus.ru/lessons/unreal-professional/#event-6470"
+    >
+      <p class="header3__user-info-popup-notification-date">30.10.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">30 октября в 20:00
+Открытый вебинар по курсу «Unreal Engine Game Developer. Professional»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="a871373ceca691d0bc89244a0765688f1034d0e3"
+      data-id="None"
+      href="https://otus.ru/lessons/loadqa/#event-6382"
+    >
+      <p class="header3__user-info-popup-notification-date">05.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">5 ноября в 20:00
+Открытый вебинар по курсу «Нагрузочное тестирование»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="1404845a410023192163ab046bd1faecb9f933bb"
+      data-id="None"
+      href="https://otus.ru/lessons/devrel/#event-6389"
+    >
+      <p class="header3__user-info-popup-notification-date">05.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">5 ноября в 20:00
+Открытый вебинар по курсу «DevRel»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="c458a87eb369ac343f9ca07544e980953c96353b"
+      data-id="None"
+      href="https://otus.ru/lessons/microservices-go/#event-6402"
+    >
+      <p class="header3__user-info-popup-notification-date">05.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">5 ноября в 20:00
+Открытый вебинар по курсу «Микросервисы на Go»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="117fbdcd3578013f4ac0119455c506cdb96b0064"
+      data-id="None"
+      href="https://otus.ru/lessons/setevoy-inzhener-basic/#event-6460"
+    >
+      <p class="header3__user-info-popup-notification-date">05.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">5 ноября в 20:00
+Открытый вебинар по курсу «Network Engineer. Basic»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="31c01c6b73e7e4cb9e6fb2b41eb9f32dc8c593b9"
+      data-id="None"
+      href="https://otus.ru/lessons/postgresql-dba/#event-6468"
+    >
+      <p class="header3__user-info-popup-notification-date">05.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">5 ноября в 20:00
+Открытый вебинар по курсу «PostgreSQL для администраторов баз данных и разработчиков»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="006cf3bf3359cdd45f85ecb1ffe258fa9358a21d"
+      data-id="None"
+      href="https://otus.ru/lessons/csharp-professional/#event-6476"
+    >
+      <p class="header3__user-info-popup-notification-date">05.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">5 ноября в 20:00
+Открытый вебинар по курсу «C# Developer. Professional»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="cbf0b9bd4efcac0d88972f1a80292fae81c08a81"
+      data-id="None"
+      href="https://otus.ru/lessons/symfony/#event-6486"
+    >
+      <p class="header3__user-info-popup-notification-date">05.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">5 ноября в 20:00
+Открытый вебинар по курсу «Symfony Framework»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="758997681da3421f76bac943624eb9161805d062"
+      data-id="None"
+      href="https://otus.ru/lessons/recommender-systems/#event-6496"
+    >
+      <p class="header3__user-info-popup-notification-date">05.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">5 ноября в 20:00
+Открытый вебинар по курсу «Рекомендательные системы»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="962e5287b99d10e08a599362f76d2876f7315ced"
+      data-id="None"
+      href="https://otus.ru/lessons/sa-ba-specialization-course/#event-6379"
+    >
+      <p class="header3__user-info-popup-notification-date">06.11.2025 в 19:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">6 ноября в 19:00
+Открытый вебинар по курсу «Системный и бизнес-анализ»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="4e84edb26e238364af0de302d11a11942854b04a"
+      data-id="None"
+      href="https://otus.ru/lessons/qajs/#event-6426"
+    >
+      <p class="header3__user-info-popup-notification-date">06.11.2025 в 19:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">6 ноября в 19:00
+Открытый вебинар по курсу «JavaScript QA Engineer»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="c5e8a48323e83b423c076574b329dee2e0561bfd"
+      data-id="None"
+      href="https://otus.ru/lessons/it_hrbp/#event-6363"
+    >
+      <p class="header3__user-info-popup-notification-date">06.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">6 ноября в 20:00
+Открытый вебинар по курсу «IT HRBP»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="cb1501badde98861efb15b264ae98d262e408859"
+      data-id="None"
+      href="https://otus.ru/lessons/head_of_support/#event-6372"
+    >
+      <p class="header3__user-info-popup-notification-date">06.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">6 ноября в 20:00
+Открытый вебинар по курсу «Руководитель поддержки пользователей в IT»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="9e144373fd959f21d3c948eae46c7f11642168ca"
+      data-id="None"
+      href="https://otus.ru/lessons/siem/#event-6409"
+    >
+      <p class="header3__user-info-popup-notification-date">06.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">6 ноября в 20:00
+Открытый вебинар по курсу «Специалист по внедрению SIEM»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="c3e62ce1b8ab2a6db08ffb3f46c39bb9f6df0ef3"
+      data-id="None"
+      href="https://otus.ru/lessons/information-security/#event-6412"
+    >
+      <p class="header3__user-info-popup-notification-date">06.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">6 ноября в 20:00
+Открытый вебинар по курсу «Информационная безопасность. Basic»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="284a0b909413ba15e9290074b9b518ae8148c2b8"
+      data-id="None"
+      href="https://otus.ru/lessons/avtomatizaciya-web-testirovaniya/#event-6428"
+    >
+      <p class="header3__user-info-popup-notification-date">06.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">6 ноября в 20:00
+Открытый вебинар по курсу «Python QA Engineer»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="b8b5883c3214a184f8326dfacb5c2ac48a2ca861"
+      data-id="None"
+      href="https://otus.ru/lessons/linux-kernel/#event-6435"
+    >
+      <p class="header3__user-info-popup-notification-date">06.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">6 ноября в 20:00
+Открытый вебинар по курсу «Разработка ядра Linux»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="6e825df53abfcf0c6705fba5271ac049584a0932"
+      data-id="None"
+      href="https://otus.ru/lessons/unity-professional/#event-6465"
+    >
+      <p class="header3__user-info-popup-notification-date">06.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">6 ноября в 20:00
+Открытый вебинар по курсу «Unity Game Developer. Professional»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="c7a2e638a3a105968466c29f5965325c13a20211"
+      data-id="None"
+      href="https://otus.ru/lessons/asp-net/#event-6473"
+    >
+      <p class="header3__user-info-popup-notification-date">06.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">6 ноября в 20:00
+Открытый вебинар по курсу «C# ASP.NET Core разработчик»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="c1f225a566fed9c63e63a51590add490dff71e88"
+      data-id="None"
+      href="https://otus.ru/lessons/network_design/#event-6494"
+    >
+      <p class="header3__user-info-popup-notification-date">06.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">6 ноября в 20:00
+Открытый вебинар по курсу «Дизайн сетей ЦОД»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="28521ab86aadfc16cc343ccf232c93fb794ae928"
+      data-id="None"
+      href="https://otus.ru/lessons/kotlin/#event-6443"
+    >
+      <p class="header3__user-info-popup-notification-date">10.11.2025 в 19:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">10 ноября в 19:00
+Открытый вебинар по курсу «Kotlin Backend Developer. Professional»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="c8e2d41c2f85494327457aa22cd1529c9b567146"
+      data-id="None"
+      href="https://otus.ru/lessons/bitrixdev/#event-6384"
+    >
+      <p class="header3__user-info-popup-notification-date">10.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">10 ноября в 20:00
+Открытый вебинар по курсу «Разработчик Битрикс24»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="9d03e9cbb9cb336fcbbcd5b62f7a8aff1a14f426"
+      data-id="None"
+      href="https://otus.ru/lessons/llm-driven-development/#event-6398"
+    >
+      <p class="header3__user-info-popup-notification-date">10.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">10 ноября в 20:00
+Открытый вебинар по курсу «LLM Driven Development»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="4c4fc1fba415d2d1850c6aa063d4d83033b95f0a"
+      data-id="None"
+      href="https://otus.ru/lessons/java-specialization/#event-6437"
+    >
+      <p class="header3__user-info-popup-notification-date">10.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">10 ноября в 20:00
+Открытый вебинар по курсу «Java-разработчик»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="7fdd3b03c8354f8949043921cf008df5e5f9c6f5"
+      data-id="None"
+      href="https://otus.ru/lessons/python-professional/#event-6446"
+    >
+      <p class="header3__user-info-popup-notification-date">10.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">10 ноября в 20:00
+Открытый вебинар по курсу «Python Developer. Professional»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="321461e4535d2f28661085ed488771c0e96d87cb"
+      data-id="None"
+      href="https://otus.ru/lessons/go-basic/#event-6471"
+    >
+      <p class="header3__user-info-popup-notification-date">10.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">10 ноября в 20:00
+Открытый вебинар по курсу «Golang Developer. Basic»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="1fbf20e531f2b9206706dedfa2cecdc0f1915de5"
+      data-id="None"
+      href="https://otus.ru/lessons/rust-developer/#event-6480"
+    >
+      <p class="header3__user-info-popup-notification-date">11.11.2025 в 18:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">11 ноября в 18:00
+Открытый вебинар по курсу «Rust Developer. Professional»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="781c86b2953fe4ba257ce5360cab980ea6eda123"
+      data-id="None"
+      href="https://otus.ru/lessons/bpmn_practice/#event-6451"
+    >
+      <p class="header3__user-info-popup-notification-date">11.11.2025 в 19:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">11 ноября в 19:00
+Открытый вебинар по курсу «BPMN: Углубленная практика»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="96a38931791609425f2ddb880b3f0f5aa0c95dd6"
+      data-id="None"
+      href="https://otus.ru/lessons/togaf/#event-6454"
+    >
+      <p class="header3__user-info-popup-notification-date">11.11.2025 в 19:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">11 ноября в 19:00
+Открытый вебинар по курсу «Архитектура корпорации. Togaf 10»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="222d3f6ac63445961b259bc39b8e9c6bcc91b8ab"
+      data-id="None"
+      href="https://otus.ru/lessons/devops-praktiki-i-instrumenty/#event-6367"
+    >
+      <p class="header3__user-info-popup-notification-date">11.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">11 ноября в 20:00
+Открытый вебинар по курсу «DevOps практики и инструменты»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="d0c7c6fa272a36c387202b330ef9b6e59a0a010f"
+      data-id="None"
+      href="https://otus.ru/lessons/java-advanced/#event-6370"
+    >
+      <p class="header3__user-info-popup-notification-date">11.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">11 ноября в 20:00
+Открытый вебинар по курсу «Java Developer. Advanced»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="753b77550d45e1d583043b5e3160fc82fce1edaf"
+      data-id="None"
+      href="https://otus.ru/lessons/head_of_support/#event-6373"
+    >
+      <p class="header3__user-info-popup-notification-date">11.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">11 ноября в 20:00
+Открытый вебинар по курсу «Руководитель поддержки пользователей в IT»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="f33d777627495151d30b2957f7b77558001df7ca"
+      data-id="None"
+      href="https://otus.ru/lessons/software-architect/#event-6387"
+    >
+      <p class="header3__user-info-popup-notification-date">11.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">11 ноября в 20:00
+Открытый вебинар по курсу «Software Architect»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="ef4b9b7bac593041d406f3f50203844d54e82aaa"
+      data-id="None"
+      href="https://otus.ru/lessons/devrel/#event-6390"
+    >
+      <p class="header3__user-info-popup-notification-date">11.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">11 ноября в 20:00
+Открытый вебинар по курсу «DevRel»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="ede6adae159c04e76abb50f6e157b95a93d51615"
+      data-id="None"
+      href="https://otus.ru/lessons/system-design/#event-6440"
+    >
+      <p class="header3__user-info-popup-notification-date">11.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">11 ноября в 20:00
+Открытый вебинар по курсу «System Design»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="a0af8623da0d6aa7e837403c556c6d0b8e246791"
+      data-id="None"
+      href="https://otus.ru/lessons/linux-hl/#event-6462"
+    >
+      <p class="header3__user-info-popup-notification-date">11.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">11 ноября в 20:00
+Открытый вебинар по курсу «Инфраструктура высоконагруженных систем»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="9f42431d14cdafd17bd130a3c24e66b8721bf210"
+      data-id="None"
+      href="https://otus.ru/lessons/unreal-professional/#event-6484"
+    >
+      <p class="header3__user-info-popup-notification-date">11.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">11 ноября в 20:00
+Открытый вебинар по курсу «Unreal Engine Game Developer. Professional»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="8b320ddc4be2c64fee5d49be21b6221ab3d2fe62"
+      data-id="None"
+      href="https://otus.ru/lessons/symfony/#event-6487"
+    >
+      <p class="header3__user-info-popup-notification-date">11.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">11 ноября в 20:00
+Открытый вебинар по курсу «Symfony Framework»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="2d3c55b95ea71641fee57dc93d9f69b500532d4a"
+      data-id="None"
+      href="https://otus.ru/lessons/ml-basic/#event-6417"
+    >
+      <p class="header3__user-info-popup-notification-date">12.11.2025 в 18:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">12 ноября в 18:00
+Открытый вебинар по курсу «Machine Learning. Basic»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="c757153d51352979d7e11730f270e2e827896190"
+      data-id="None"
+      href="https://otus.ru/lessons/ai-for-devs/#event-6431"
+    >
+      <p class="header3__user-info-popup-notification-date">12.11.2025 в 19:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">12 ноября в 19:00
+Открытый вебинар по курсу «AI для разработчиков»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="dd7827f589be0b7406ef49217f18bf3c021df4b3"
+      data-id="None"
+      href="https://otus.ru/lessons/it_hrbp/#event-6364"
+    >
+      <p class="header3__user-info-popup-notification-date">12.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">12 ноября в 20:00
+Открытый вебинар по курсу «IT HRBP»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="eae57e4aff752447fe50edc9755f2f814acc14a7"
+      data-id="None"
+      href="https://otus.ru/lessons/golang-professional/#event-6401"
+    >
+      <p class="header3__user-info-popup-notification-date">12.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">12 ноября в 20:00
+Открытый вебинар по курсу «Golang Developer. Professional»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="87042948b448d402a50a1ddc479dc460c661d06e"
+      data-id="None"
+      href="https://otus.ru/lessons/javaspring/#event-6415"
+    >
+      <p class="header3__user-info-popup-notification-date">12.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">12 ноября в 20:00
+Открытый вебинар по курсу «Разработчик на Spring Framework»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="3b2a8a7e0a1d38ffc02630cf7fb96db4898e39c3"
+      data-id="None"
+      href="https://otus.ru/lessons/react/#event-6418"
+    >
+      <p class="header3__user-info-popup-notification-date">12.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">12 ноября в 20:00
+Открытый вебинар по курсу «React.js Developer»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="64ef3880e951eb62d9326d51b08861c6c01fcea0"
+      data-id="None"
+      href="https://otus.ru/lessons/microservices-go/#event-6420"
+    >
+      <p class="header3__user-info-popup-notification-date">12.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">12 ноября в 20:00
+Открытый вебинар по курсу «Микросервисы на Go»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="89347d1f95879e2c317668ef72b8d3ec710a3826"
+      data-id="None"
+      href="https://otus.ru/lessons/chatbots/#event-6421"
+    >
+      <p class="header3__user-info-popup-notification-date">12.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">12 ноября в 20:00
+Открытый вебинар по курсу «Диалоговые боты и голосовые помощники»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="c646c5d8ee37d3c66afdfa38cc8515dc1a98ead1"
+      data-id="None"
+      href="https://otus.ru/lessons/kafka/#event-6449"
+    >
+      <p class="header3__user-info-popup-notification-date">12.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">12 ноября в 20:00
+Открытый вебинар по курсу «Apache Kafka»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="9c9731d8e7704acacb282166ed34ae7d4755dbe8"
+      data-id="None"
+      href="https://otus.ru/lessons/python-specialization/#event-6457"
+    >
+      <p class="header3__user-info-popup-notification-date">12.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">12 ноября в 20:00
+Открытый вебинар по курсу «Python Developer»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="7bbaa4ab290c6ab31182a5b50caf89b3dbb4c2b5"
+      data-id="None"
+      href="https://otus.ru/lessons/asp-net/#event-6474"
+    >
+      <p class="header3__user-info-popup-notification-date">12.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">12 ноября в 20:00
+Открытый вебинар по курсу «C# ASP.NET Core разработчик»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="90fed0aa1473d509abdf8e534e74f41de7f623fd"
+      data-id="None"
+      href="https://otus.ru/lessons/csharp-professional/#event-6477"
+    >
+      <p class="header3__user-info-popup-notification-date">12.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">12 ноября в 20:00
+Открытый вебинар по курсу «C# Developer. Professional»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="b80c4f2b943ac80c906db521d845cc5aea0afade"
+      data-id="None"
+      href="https://otus.ru/lessons/nlp-advanced/#event-6396"
+    >
+      <p class="header3__user-info-popup-notification-date">13.11.2025 в 18:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">13 ноября в 18:00
+Открытый вебинар по курсу «NLP. Advanced»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="257eea3df6225ef17e156d2e7e2c28515ad35d63"
+      data-id="None"
+      href="https://otus.ru/lessons/system-analyst-specialization/#event-6376"
+    >
+      <p class="header3__user-info-popup-notification-date">13.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">13 ноября в 20:00
+Открытый вебинар по курсу «Системный аналитик»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="da1464d6fa80e301821e640ad1ce0e2c2f822ffe"
+      data-id="None"
+      href="https://otus.ru/lessons/ml-basic/#event-6393"
+    >
+      <p class="header3__user-info-popup-notification-date">13.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">13 ноября в 20:00
+Открытый вебинар по курсу «Machine Learning. Basic»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="d5d90e6e6d84e44b12be2ecbebe24bdfd87e456b"
+      data-id="None"
+      href="https://otus.ru/lessons/devsecops/#event-6404"
+    >
+      <p class="header3__user-info-popup-notification-date">13.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">13 ноября в 20:00
+Открытый вебинар по курсу «Внедрение и работа в DevSecOps»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="bb45af8e804c8cf8815edc60c805d077e61de98c"
+      data-id="None"
+      href="https://otus.ru/lessons/data-quality/#event-6423"
+    >
+      <p class="header3__user-info-popup-notification-date">13.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">13 ноября в 20:00
+Открытый вебинар по курсу «Data Quality»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="001bfa205040d6fab9224281e28737a3a7d53aa8"
+      data-id="None"
+      href="https://otus.ru/lessons/avtomatizaciya-web-testirovaniya/#event-6429"
+    >
+      <p class="header3__user-info-popup-notification-date">13.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">13 ноября в 20:00
+Открытый вебинар по курсу «Python QA Engineer»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="5c482aed06c054665f6770d73e916ffe8101805c"
+      data-id="None"
+      href="https://otus.ru/lessons/angular-developer/#event-6491"
+    >
+      <p class="header3__user-info-popup-notification-date">13.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">13 ноября в 20:00
+Открытый вебинар по курсу «Angular Developer»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="dbd45183722582f8275d5a0f0b8628b709cd4646"
+      data-id="None"
+      href="https://otus.ru/lessons/ai-for-devs/#event-6432"
+    >
+      <p class="header3__user-info-popup-notification-date">17.11.2025 в 19:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">17 ноября в 19:00
+Открытый вебинар по курсу «AI для разработчиков»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="e14db53dea05fd4c43afe2d4f9f1534b2845047c"
+      data-id="None"
+      href="https://otus.ru/lessons/togaf/#event-6455"
+    >
+      <p class="header3__user-info-popup-notification-date">17.11.2025 в 19:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">17 ноября в 19:00
+Открытый вебинар по курсу «Архитектура корпорации. Togaf 10»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="a44aeddc07b33241268118f963868241f4e71b14"
+      data-id="None"
+      href="https://otus.ru/lessons/devops-praktiki-i-instrumenty/#event-6368"
+    >
+      <p class="header3__user-info-popup-notification-date">17.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">17 ноября в 20:00
+Открытый вебинар по курсу «DevOps практики и инструменты»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="8806890014c8930c9cab365c38f62039e342d1c9"
+      data-id="None"
+      href="https://otus.ru/lessons/software-architect/#event-6388"
+    >
+      <p class="header3__user-info-popup-notification-date">17.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">17 ноября в 20:00
+Открытый вебинар по курсу «Software Architect»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="35d629372b082493866d1d5a91484e581c080722"
+      data-id="None"
+      href="https://otus.ru/lessons/sre/#event-6434"
+    >
+      <p class="header3__user-info-popup-notification-date">17.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">17 ноября в 20:00
+Открытый вебинар по курсу «SRE практики и инструменты»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="57f836fc56174546178588bb4c51a1dd99711f63"
+      data-id="None"
+      href="https://otus.ru/lessons/system-design/#event-6441"
+    >
+      <p class="header3__user-info-popup-notification-date">17.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">17 ноября в 20:00
+Открытый вебинар по курсу «System Design»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="805f1b5eec974320d924fe439bdd0bfdbd8da4d4"
+      data-id="None"
+      href="https://otus.ru/lessons/go-basic/#event-6472"
+    >
+      <p class="header3__user-info-popup-notification-date">17.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">17 ноября в 20:00
+Открытый вебинар по курсу «Golang Developer. Basic»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="e0bfcc1065907f97da6eb0648951a8a3866c3d92"
+      data-id="None"
+      href="https://otus.ru/lessons/network_design/#event-6495"
+    >
+      <p class="header3__user-info-popup-notification-date">17.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">17 ноября в 20:00
+Открытый вебинар по курсу «Дизайн сетей ЦОД»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="14c52e14ae70953b77b77eeae1038c10d0b8337b"
+      data-id="None"
+      href="https://otus.ru/lessons/loadqa/#event-6381"
+    >
+      <p class="header3__user-info-popup-notification-date">18.11.2025 в 19:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">18 ноября в 19:00
+Открытый вебинар по курсу «Нагрузочное тестирование»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="dc029eec4659f83658f8596b8c66f110d1f021fb"
+      data-id="None"
+      href="https://otus.ru/lessons/qajs/#event-6427"
+    >
+      <p class="header3__user-info-popup-notification-date">18.11.2025 в 19:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">18 ноября в 19:00
+Открытый вебинар по курсу «JavaScript QA Engineer»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="95bbc7f5dd817a0507a0ae60050bca6394324ec3"
+      data-id="None"
+      href="https://otus.ru/lessons/react/#event-6407"
+    >
+      <p class="header3__user-info-popup-notification-date">18.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">18 ноября в 20:00
+Открытый вебинар по курсу «React.js Developer»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="b15be04c0141c99698edfb8cbceea141f59d8934"
+      data-id="None"
+      href="https://otus.ru/lessons/siem/#event-6410"
+    >
+      <p class="header3__user-info-popup-notification-date">18.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">18 ноября в 20:00
+Открытый вебинар по курсу «Специалист по внедрению SIEM»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="202cb07c073a35b7be4e06ee29c1a08e1f39c1b4"
+      data-id="None"
+      href="https://otus.ru/lessons/avtomatizaciya-web-testirovaniya/#event-6430"
+    >
+      <p class="header3__user-info-popup-notification-date">18.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">18 ноября в 20:00
+Открытый вебинар по курсу «Python QA Engineer»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="b8e8f36f4f4363df6f1da36df9b2380c428b61a9"
+      data-id="None"
+      href="https://otus.ru/lessons/java-specialization/#event-6438"
+    >
+      <p class="header3__user-info-popup-notification-date">18.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">18 ноября в 20:00
+Открытый вебинар по курсу «Java-разработчик»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="588f670aa49b2cdd6c1dc7fed0a0daba603981e3"
+      data-id="None"
+      href="https://otus.ru/lessons/python-professional/#event-6447"
+    >
+      <p class="header3__user-info-popup-notification-date">18.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">18 ноября в 20:00
+Открытый вебинар по курсу «Python Developer. Professional»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="2d607902360e90d3a6c593c8c4bb681e3b91b7ac"
+      data-id="None"
+      href="https://otus.ru/lessons/asp-net/#event-6475"
+    >
+      <p class="header3__user-info-popup-notification-date">18.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">18 ноября в 20:00
+Открытый вебинар по курсу «C# ASP.NET Core разработчик»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="5022c001d39aa7a2aee0fae8cee7348657061a31"
+      data-id="None"
+      href="https://otus.ru/lessons/csharp-professional/#event-6478"
+    >
+      <p class="header3__user-info-popup-notification-date">18.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">18 ноября в 20:00
+Открытый вебинар по курсу «C# Developer. Professional»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="aad5f995bf8837de88715ae915f99f23253eddfd"
+      data-id="None"
+      href="https://otus.ru/lessons/unreal-professional/#event-6483"
+    >
+      <p class="header3__user-info-popup-notification-date">18.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">18 ноября в 20:00
+Открытый вебинар по курсу «Unreal Engine Game Developer. Professional»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="75bdcc40f49fffb2e7db91409e1eb7ecd48578d7"
+      data-id="None"
+      href="https://otus.ru/lessons/head_of_support/#event-6374"
+    >
+      <p class="header3__user-info-popup-notification-date">19.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">19 ноября в 20:00
+Открытый вебинар по курсу «Руководитель поддержки пользователей в IT»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="6fd6d6afb051d631af9170429226bb28e98f5f96"
+      data-id="None"
+      href="https://otus.ru/lessons/bitrixdev/#event-6385"
+    >
+      <p class="header3__user-info-popup-notification-date">19.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">19 ноября в 20:00
+Открытый вебинар по курсу «Разработчик Битрикс24»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="b7c81f5bd1057c474d9f0cf4be77026edeff0b63"
+      data-id="None"
+      href="https://otus.ru/lessons/llm-driven-development/#event-6399"
+    >
+      <p class="header3__user-info-popup-notification-date">19.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">19 ноября в 20:00
+Открытый вебинар по курсу «LLM Driven Development»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="8fcf8c8dfc83ceeb0176edc55214c133fc63d765"
+      data-id="None"
+      href="https://otus.ru/lessons/information-security/#event-6413"
+    >
+      <p class="header3__user-info-popup-notification-date">19.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">19 ноября в 20:00
+Открытый вебинар по курсу «Информационная безопасность. Basic»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="d2b901df4db92435d24184045edf87c0c8a85249"
+      data-id="None"
+      href="https://otus.ru/lessons/chatbots/#event-6422"
+    >
+      <p class="header3__user-info-popup-notification-date">19.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">19 ноября в 20:00
+Открытый вебинар по курсу «Диалоговые боты и голосовые помощники»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="fb2244ccda846abcdf08580d37ac25a34f3cfab1"
+      data-id="None"
+      href="https://otus.ru/lessons/python-specialization/#event-6458"
+    >
+      <p class="header3__user-info-popup-notification-date">19.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">19 ноября в 20:00
+Открытый вебинар по курсу «Python Developer»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="56c2956debb7429c0c4c1e93e7293e2c16681efd"
+      data-id="None"
+      href="https://otus.ru/lessons/postgresql-dba/#event-6469"
+    >
+      <p class="header3__user-info-popup-notification-date">19.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">19 ноября в 20:00
+Открытый вебинар по курсу «PostgreSQL для администраторов баз данных и разработчиков»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="46b1b1d2ca3f30fbcebff1a30bd8e73c83e39d9f"
+      data-id="None"
+      href="https://otus.ru/lessons/rust-developer/#event-6481"
+    >
+      <p class="header3__user-info-popup-notification-date">19.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">19 ноября в 20:00
+Открытый вебинар по курсу «Rust Developer. Professional»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="66c6fac1b02e4cbabbab6c74cfee47b896a73613"
+      data-id="None"
+      href="https://otus.ru/lessons/angular-developer/#event-6492"
+    >
+      <p class="header3__user-info-popup-notification-date">19.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">19 ноября в 20:00
+Открытый вебинар по курсу «Angular Developer»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="f5507a5de94e9b6bdd128ca5f30e4b2c1bb4cd5d"
+      data-id="None"
+      href="https://otus.ru/lessons/nlp-advanced/#event-6397"
+    >
+      <p class="header3__user-info-popup-notification-date">20.11.2025 в 18:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">20 ноября в 18:00
+Открытый вебинар по курсу «NLP. Advanced»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="15048a4b23cc2fbbb47794bf5f515ea84b7b5ecd"
+      data-id="None"
+      href="https://otus.ru/lessons/kafka/#event-6450"
+    >
+      <p class="header3__user-info-popup-notification-date">20.11.2025 в 18:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">20 ноября в 18:00
+Открытый вебинар по курсу «Apache Kafka»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="99335f8f5c6590ca2ff2f00c004c127e93223bbf"
+      data-id="None"
+      href="https://otus.ru/lessons/kotlin/#event-6444"
+    >
+      <p class="header3__user-info-popup-notification-date">20.11.2025 в 19:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">20 ноября в 19:00
+Открытый вебинар по курсу «Kotlin Backend Developer. Professional»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="de5140158a18ab125e99a6d946074022df4fd566"
+      data-id="None"
+      href="https://otus.ru/lessons/bpmn_practice/#event-6452"
+    >
+      <p class="header3__user-info-popup-notification-date">20.11.2025 в 19:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">20 ноября в 19:00
+Открытый вебинар по курсу «BPMN: Углубленная практика»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="b4bfe1d127c79ce185cd95558a60bfd374a46a21"
+      data-id="None"
+      href="https://otus.ru/lessons/linux-hl/#event-6463"
+    >
+      <p class="header3__user-info-popup-notification-date">20.11.2025 в 19:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">20 ноября в 19:00
+Открытый вебинар по курсу «Инфраструктура высоконагруженных систем»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="84eacf90d87dcc28097b058a45202d77006954ea"
+      data-id="None"
+      href="https://otus.ru/lessons/it_hrbp/#event-6365"
+    >
+      <p class="header3__user-info-popup-notification-date">20.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">20 ноября в 20:00
+Открытый вебинар по курсу «IT HRBP»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="8621245df1277430e0e2b0dc430a2ed8ad7b6b18"
+      data-id="None"
+      href="https://otus.ru/lessons/java-advanced/#event-6371"
+    >
+      <p class="header3__user-info-popup-notification-date">20.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">20 ноября в 20:00
+Открытый вебинар по курсу «Java Developer. Advanced»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="fcf2a67af54ae2e581001bf7fa77487329533da1"
+      data-id="None"
+      href="https://otus.ru/lessons/sa-ba-specialization-course/#event-6380"
+    >
+      <p class="header3__user-info-popup-notification-date">20.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">20 ноября в 20:00
+Открытый вебинар по курсу «Системный и бизнес-анализ»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="9c0bab5424232261e467a23b30862b3788ccbca9"
+      data-id="None"
+      href="https://otus.ru/lessons/devrel/#event-6391"
+    >
+      <p class="header3__user-info-popup-notification-date">20.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">20 ноября в 20:00
+Открытый вебинар по курсу «DevRel»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="196c1737804e2f718924cb404ef066d522aa1e76"
+      data-id="None"
+      href="https://otus.ru/lessons/devsecops/#event-6405"
+    >
+      <p class="header3__user-info-popup-notification-date">20.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">20 ноября в 20:00
+Открытый вебинар по курсу «Внедрение и работа в DevSecOps»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="afd59ea2876083addda7fd1368a9b05ab04a9d54"
+      data-id="None"
+      href="https://otus.ru/lessons/unity-professional/#event-6466"
+    >
+      <p class="header3__user-info-popup-notification-date">20.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">20 ноября в 20:00
+Открытый вебинар по курсу «Unity Game Developer. Professional»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="204ad3b06796e45617a2a18cb7b3b1278f05b498"
+      data-id="None"
+      href="https://otus.ru/lessons/symfony/#event-6488"
+    >
+      <p class="header3__user-info-popup-notification-date">20.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">20 ноября в 20:00
+Открытый вебинар по курсу «Symfony Framework»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="455377960d7b8d916d59047993fc0faabecd2c60"
+      data-id="None"
+      href="https://otus.ru/lessons/ml-basic/#event-6394"
+    >
+      <p class="header3__user-info-popup-notification-date">24.11.2025 в 18:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">24 ноября в 18:00
+Открытый вебинар по курсу «Machine Learning. Basic»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="aac89e52e2d7240a87608912f0d6b953860380ed"
+      data-id="None"
+      href="https://otus.ru/lessons/system-analyst-specialization/#event-6377"
+    >
+      <p class="header3__user-info-popup-notification-date">24.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">24 ноября в 20:00
+Открытый вебинар по курсу «Системный аналитик»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="2e18c9b041843c3513dfc56213b29338298fc2e5"
+      data-id="None"
+      href="https://otus.ru/lessons/javaspring/#event-6416"
+    >
+      <p class="header3__user-info-popup-notification-date">24.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">24 ноября в 20:00
+Открытый вебинар по курсу «Разработчик на Spring Framework»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="f9c47533a0b33421a90957025a5880e37fd3ef79"
+      data-id="None"
+      href="https://otus.ru/lessons/data-quality/#event-6424"
+    >
+      <p class="header3__user-info-popup-notification-date">24.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">24 ноября в 20:00
+Открытый вебинар по курсу «Data Quality»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="fd98acbea3c4c484ca610e446da74817e20299ac"
+      data-id="None"
+      href="https://otus.ru/lessons/linux-kernel/#event-6439"
+    >
+      <p class="header3__user-info-popup-notification-date">24.11.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">24 ноября в 20:00
+Открытый вебинар по курсу «Разработка ядра Linux»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="e59ff60593c463f6adafe43e5cc68dc5442ecb5d"
+      data-id="None"
+      href="https://otus.ru/lessons/machinelearning/#event-6497"
+    >
+      <p class="header3__user-info-popup-notification-date">25.11.2025 в 18:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">25 ноября в 18:00
+Открытый вебинар по курсу «Machine Learning. Professional»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="5e7259a45d1a602b03dc84257f6d8538d978548a"
+      data-id="None"
+      href="https://otus.ru/lessons/ml-bigdata/#event-6500"
+    >
+      <p class="header3__user-info-popup-notification-date">26.11.2025 в 18:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">26 ноября в 18:00
+Открытый вебинар по курсу «MLOps»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="3a389d7bbbc92900a6d0af0cd2893bb22d6d29b1"
+      data-id="None"
+      href="https://otus.ru/lessons/machinelearning/#event-6498"
+    >
+      <p class="header3__user-info-popup-notification-date">08.12.2025 в 18:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">8 декабря в 18:00
+Открытый вебинар по курсу «Machine Learning. Professional»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="9db974577334eac2b51e17e67bb08d994f55067f"
+      data-id="None"
+      href="https://otus.ru/lessons/ml-bigdata/#event-6501"
+    >
+      <p class="header3__user-info-popup-notification-date">08.12.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">8 декабря в 20:00
+Открытый вебинар по курсу «MLOps»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="579faa14cb409be31085d82dcaae700919273586"
+      data-id="None"
+      href="https://otus.ru/lessons/ml-bigdata/#event-6502"
+    >
+      <p class="header3__user-info-popup-notification-date">16.12.2025 в 20:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">16 декабря в 20:00
+Открытый вебинар по курсу «MLOps»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="f4066407340f67a2752851519b39181fb03d04cd"
+      data-id="None"
+      href="https://otus.ru/lessons/machinelearning/#event-6499"
+    >
+      <p class="header3__user-info-popup-notification-date">17.12.2025 в 18:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">17 декабря в 18:00
+Открытый вебинар по курсу «Machine Learning. Professional»</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="4e2bc47af233036167401367ecffdc4ccae36764"
+      data-id="607430"
+      href="/learning/314175/#/homework-chat/32353/"
+    >
+      <p class="header3__user-info-popup-notification-date">29.12.2024 в 18:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">Привет, предлагаю приступить к выполнению домашнего задания &quot;Rust паттерны&quot;</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="2ec28204ad1c1f0ec649d544c547ac242e8867b7"
+      data-id="615873"
+      href="/learning/314175/#/homework-chat/32355/"
+    >
+      <p class="header3__user-info-popup-notification-date">26.01.2025 в 18:01 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">Привет, предлагаю приступить к выполнению домашнего задания &quot;Графический интерфейс &quot;Умной розетки&quot;&quot;</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="32b49bd562996a9b79e8f3a323f71c551d7dc1c8"
+      data-id="622196"
+      href="/learning/314175/#/homework-chat/32356/"
+    >
+      <p class="header3__user-info-popup-notification-date">09.02.2025 в 18:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">Привет, предлагаю приступить к выполнению домашнего задания &quot;Динамическая библиотека &quot;Умная розетка&quot;&quot;</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="331c952058d319b767efb6d5570531db959d5d6a"
+      data-id="623946"
+      href="/learning/314175/#/homework-chat/32357/"
+    >
+      <p class="header3__user-info-popup-notification-date">13.02.2025 в 18:00 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">Привет, предлагаю приступить к выполнению домашнего задания &quot;Проектная работа&quot;</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="600846c617525adfb00ead84f1298d0785e8c50c"
+      data-id="627691"
+      href="https://otus.ru/polls/101648/"
+    >
+      <p class="header3__user-info-popup-notification-date">24.02.2025 в 12:02 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">Вы остались довольны обучением? Пройдите опрос по итогам курса</span>
+    </a>
+    
+  
+  
+    <a
+      class="header3__user-info-popup-notification"
+      data-uid="600846c617525adfb00ead84f1298d0785e8c50c"
+      data-id="630760"
+      href="https://otus.ru/polls/101648/"
+    >
+      <p class="header3__user-info-popup-notification-date">03.03.2025 в 12:01 по МСК</p>
+      <span class="header3__user-info-popup-notification-text">Вы остались довольны обучением? Пройдите опрос по итогам курса</span>
+    </a>
+    
+  
+
+  
+    <a
+      class="header3__user-info-popup-button header3__user-info-popup-all-notifications"
+      href="/notifications/"
+    >
+      Все уведомления (134)
+    </a>
+  
+
+  <button
+    color="gray"
+    class="header3__user-info-popup-close js-header3-popup-close"
+  >
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      width="40"
+      height="40"
+      viewBox="0 0 24 24"
+      fill="none"
+    >
+      <mask id="header3-mobile-close-mask-notifications">
+        <rect width="24" height="24" fill="white" rx="6.5" ry="6.5"></rect>
+        <path
+          d="M14.3955 9.59491L9.60352 14.3869"
+          stroke="black"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        ></path>
+        <path
+          d="M14.3971 14.3898L9.60107 9.5928"
+          stroke="black"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        ></path>
+      </mask>
+      <rect
+        width="24"
+        height="24"
+        fill="currentColor"
+        mask="url(#header3-mobile-close-mask-notifications)"
+      ></rect>
+    </svg>
+  </button>
+</div>
+
+  
+
+
+
+  </div>
+  
+
+  
+
+
+
+
+  
+    
+    
+  <div data-name="user-info" class="header3__nav-item js-header3-popup-trigger   header3__nav-item-user-info" >
+    
+    
+
+<div class="header3__user-info-avatar ">
+  
+  <img
+    class="header3__user-info-avatar-img"
+    src="https://cdn.otus.ru/media/public/c2/53/avatar-371579-c2531c.png"
+  />
+  
+</div>
+
+    <span class="header3__user-info-name">Александр</span>
+    <div class="header3__nav-item-arrow-container js-header3-popup-arrow">
+      <svg
+        width="10"
+        height="5"
+        viewBox="0 0 10 5"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+        class="header3__nav-item-arrow"
+      >
+        <path
+          fill-rule="evenodd"
+          clip-rule="evenodd"
+          d="M1.10067 0.378818C1.29593 0.183556 1.61251 0.183555 1.80778 0.378818L5.00023 3.57127L8.19272 0.378777C8.38798 0.183515 8.70457 0.183515 8.89983 0.378777C9.09509 0.574039 9.09509 0.890622 8.89983 1.08588L5.3643 4.62142C5.26426 4.72146 5.13237 4.77024 5.00127 4.76777C4.8695 4.77079 4.73676 4.72202 4.6362 4.62146L1.10067 1.08592C0.905408 0.890663 0.905408 0.57408 1.10067 0.378818Z"
+          fill="currentColor"
+        ></path>
+      </svg>
+    </div>
+
+    
+  
+    
+  
+<div
+  data-name="user-info"
+  data-max="true"
+  class="header3__user-info-popup  js-header3-popup"
+  style="display: none;"
+>
+  
+    <div class="header3__user-info-popup-container js-header3-popup-container">
+      <div class="header3__user-info-popup-user">
+        
+
+<div class="header3__user-info-avatar header3__user-info-popup-avatar">
+  
+  <img
+    class="header3__user-info-avatar-img"
+    src="https://cdn.otus.ru/media/public/c2/53/avatar-371579-c2531c.png"
+  />
+  
+</div>
+
+        Александр
+      </div>
+      <div class="header3__user-info-popup-links">
+        <a
+          class="header3__nav-section-item header3__user-info-popup-link"
+          href="/lk/biography/personal/"
+        >
+          Мой профиль
+        </a>
+
+        
+
+        
+
+        
+
+        
+
+        
+
+        
+
+        
+          <a
+            class="header3__nav-section-item header3__user-info-popup-link"
+            href="/learning/"
+          >
+            Личный кабинет
+          </a>
+        
+
+        
+          <a
+            class="header3__nav-section-item header3__user-info-popup-link"
+            href="/lk/subscription"
+          >
+            Подписка
+          </a>
+        
+
+        
+          
+            <a
+              class="header3__nav-section-item header3__user-info-popup-link"
+              href="/lk/payment/"
+            >
+              Оплата
+            </a>
+          
+
+          
+            
+              <a
+                class="header3__nav-section-item header3__user-info-popup-link"
+                href="/schedule/"
+              >
+            
+              Расписание занятий
+            </a>
+          
+
+        
+      </div>
+      
+        <a
+          class="header3__user-info-popup-button header3__user-info-popup-logout js-logout"
+        >
+          Выйти
+        </a>
+      
+    </div>
+
+  <button
+    color="gray"
+    class="header3__user-info-popup-close js-header3-popup-close"
+  >
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      width="40"
+      height="40"
+      viewBox="0 0 24 24"
+      fill="none"
+    >
+      <mask id="header3-mobile-close-mask-user-info">
+        <rect width="24" height="24" fill="white" rx="6.5" ry="6.5"></rect>
+        <path
+          d="M14.3955 9.59491L9.60352 14.3869"
+          stroke="black"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        ></path>
+        <path
+          d="M14.3971 14.3898L9.60107 9.5928"
+          stroke="black"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        ></path>
+      </mask>
+      <rect
+        width="24"
+        height="24"
+        fill="currentColor"
+        mask="url(#header3-mobile-close-mask-user-info)"
+      ></rect>
+    </svg>
+  </button>
+</div>
+
+
+
+  
+
+  </div>
+  
+
+
+  
+
+
+
+      
+      
+
+<div class="header3__hamburger">
+  <button data-name="hamburger" class="header3__hamburger-button js-header3-popup-trigger">
+    <svg
+      class="header3__hamburger-icon js-header3-popup-trigger-icon-default"
+      width="28"
+      height="22"
+      viewBox="0 0 28 22"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M2.15999 0.119995C1.09961 0.119995 0.23999 0.979576 0.23999 2.04C0.23999 3.10035 1.09961 3.96 2.15999 3.96H25.84C26.9004 3.96 27.76 3.10035 27.76 2.04C27.76 0.979576 26.9004 0.119995 25.84 0.119995H2.15999ZM2.15999 9.08C1.09961 9.08 0.23999 9.93957 0.23999 11C0.23999 12.0604 1.09961 12.92 2.15999 12.92H25.84C26.9004 12.92 27.76 12.0604 27.76 11C27.76 9.93957 26.9004 9.08 25.84 9.08H2.15999ZM2.15999 18.04C1.09961 18.04 0.23999 18.8996 0.23999 19.96C0.23999 21.0204 1.09961 21.88 2.15999 21.88H25.84C26.9004 21.88 27.76 21.0204 27.76 19.96C27.76 18.8996 26.9004 18.04 25.84 18.04H2.15999Z"
+        fill="currentColor"
+      ></path>
+    </svg>
+    <svg
+      width="24"
+      height="24"
+      viewBox="0 0 24 24"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+      class="header3__hamburger-icon-close js-header3-popup-trigger-icon-close"
+    >
+      <path
+        fill-rule="evenodd"
+        clip-rule="evenodd"
+        d="M12 0.75C11.3096 0.75 10.75 1.30964 10.75 2V10.75L2 10.75C1.30964 10.75 0.75 11.3096 0.75 12C0.75 12.6904 1.30964 13.25 2 13.25L10.75 13.25L10.75 22C10.75 22.6904 11.3096 23.25 12 23.25C12.6904 23.25 13.25 22.6904 13.25 22L13.25 13.25L22 13.25C22.6904 13.25 23.25 12.6904 23.25 12C23.25 11.3096 22.6904 10.75 22 10.75L13.25 10.75V2C13.25 1.30964 12.6904 0.75 12 0.75Z"
+        fill="currentColor"
+      ></path>
+    </svg>
+  </button>
+  <div
+    data-name="hamburger"
+    data-only-click="true"
+    class="header3__nav-item-popup-wrapper js-header3-popup"
+    style="display: none;"
+  >
+    <div
+      class="header3__nav-item-popup-container js-header3-popup-container"
+    >
+      <svg
+  class="header3__nav-item-popup-figure"
+  viewBox="0 0 600 600"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+>
+  <path
+    d="M125.573 140.619C131.659 71.6017 210.245 34.9562 267.027 74.6573L553.942 275.262C610.723 314.962 603.117 401.233 540.247 430.55L222.58 578.681C159.71 607.997 88.7344 558.37 94.8204 489.355L125.573 140.619Z"
+    stroke="#eaeaea"
+    class="header3__nav-item-popup-figure-spinner"
+  ></path>
+  <path
+    d="M148.472 246.647C133.624 191.005 184.615 140.013 240.257 154.862L519.856 229.476C575.498 244.325 594.059 313.877 553.266 354.67L348.281 559.656C307.488 600.449 237.935 581.888 223.087 526.246L148.472 246.647Z"
+    fill="url(#paint0_linear-hamburger)"
+  ></path>
+  <defs>
+    <linearGradient
+      id="paint0_linear-hamburger"
+      x1="128.696"
+      y1="395.739"
+      x2="443.538"
+      y2="180.173"
+      gradientUnits="userSpaceOnUse"
+    >
+      <stop stop-color="#f9f9f9"></stop>
+      <stop offset="1" stop-color="#EBEBEB"></stop>
+    </linearGradient>
+  </defs>
+</svg>
+
+      <div class="header3__nav-item-popup-content header3__hamburger-tabs">
+        <ul>
+          <li
+            class="header3__hamburger-tabs-tab header3__hamburger-tabs-tab_active"
+          >
+            Обучение
+          </li>
+          <li class="header3__hamburger-tabs-tab">
+            Информация
+          </li>
+          
+            <li
+              class="header3__hamburger-tabs-tab"
+            >
+              Мои курсы
+            </li>
+          
+        </ul>
+        <div class="header3__hamburger-tabs-tab-content-wrapper">
+          <div
+            class="header3__hamburger-tabs-tab-content header3__hamburger-tabs-tab-learning header3__hamburger-tabs-tab-content_active"
+          >
+            
+
+
+  
+
+<div class="header3__user-courses header3__user-courses-nav">
+  
+  <a class="header3__user-courses-title" href="/learning/">Мои курсы</a>
+
+  
+  
+
+  
+    
+      
+      
+    
+    <a
+  class="header3__user-courses-link "
+  href="/learning/278404/"
+>
+  <span class="header3__user-courses-link-text">C++ Developer. Professional</span>
+</a>
+  
+    
+      
+      
+    
+    <a
+  class="header3__user-courses-link "
+  href="/learning/438301/"
+>
+  <span class="header3__user-courses-link-text">Kotlin QA Engineer</span>
+</a>
+  
+    
+      
+      
+    
+    <a
+  class="header3__user-courses-link "
+  href="/learning/438304/"
+>
+  <span class="header3__user-courses-link-text">Автоматизированное тестирование веб-сервисов на Go</span>
+</a>
+  
+    
+      
+      
+    
+    <a
+  class="header3__user-courses-link "
+  href="/learning/441509/"
+>
+  <span class="header3__user-courses-link-text">SRE практики и инструменты</span>
+</a>
+  
+
+  
+    
+    
+    <a
+  class="header3__user-courses-link header3__user-courses-link_bold"
+  href="/learning/"
+>
+  <span class="header3__user-courses-link-text">Показать все (26)</span>
+</a>
+  
+</div>
+
+
+
+<div class="header3__nav-column">
+  
+  
+  
+    
+  <div>
+    <p class="header3__nav-section-title ">Все курсы</p>
+    
+  <div class="header3__nav-section-items header3__nav-section-items_learning header3__nav-section-items_learning_rows-8">
+    
+        
+          <a
+            class="header3__nav-section-item"
+            href="/categories/programming/"
+          >
+            Программирование (113)
+          </a>
+        
+    
+        
+          <a
+            class="header3__nav-section-item"
+            href="/categories/architecture/"
+          >
+            Архитектура (17)
+          </a>
+        
+    
+        
+          <a
+            class="header3__nav-section-item"
+            href="/categories/data-science/"
+          >
+            Data Science (28)
+          </a>
+        
+    
+        
+          <a
+            class="header3__nav-section-item"
+            href="/categories/operations/"
+          >
+            Инфраструктура (57)
+          </a>
+        
+    
+        
+          <a
+            class="header3__nav-section-item"
+            href="/categories/gamedev/"
+          >
+            GameDev (10)
+          </a>
+        
+    
+        
+          <a
+            class="header3__nav-section-item"
+            href="/categories/information-security-courses/"
+          >
+            Безопасность (15)
+          </a>
+        
+    
+        
+          <a
+            class="header3__nav-section-item"
+            href="/categories/marketing-business/"
+          >
+            Управление (39)
+          </a>
+        
+    
+        
+          <a
+            class="header3__nav-section-item"
+            href="/categories/analytics/"
+          >
+            Аналитика и анализ (23)
+          </a>
+        
+    
+        
+          <a
+            class="header3__nav-section-item"
+            href="/categories/business-product/"
+          >
+            Бизнес и продукт в IT (24)
+          </a>
+        
+    
+        
+          <a
+            class="header3__nav-section-item"
+            href="/categories/testing/"
+          >
+            Тестирование (12)
+          </a>
+        
+    
+        
+          <a
+            class="header3__nav-section-item"
+            href="/categories/it-bez-programmirovanija/"
+          >
+            IT без программирования (15)
+          </a>
+        
+    
+        
+          <a
+            class="header3__nav-section-item"
+            href="/categories/import-substitution/"
+          >
+            Импортозамещение (15)
+          </a>
+        
+    
+        
+          <a
+            class="header3__nav-section-item"
+            href="/categories/corporate/"
+          >
+            Корпоративные курсы (27)
+          </a>
+        
+    
+
+    
+        <a
+          class="header3__nav-section-item"
+          href="/categories/spec/"
+        >
+          Специализации (13)
+        </a>
+    
+
+    
+        <a
+          class="header3__nav-section-item"
+          href="/categories/online/"
+        >
+          Подготовительные курсы (14)
+        </a>
+    
+    </div>
+
+  </div>
+
+  
+
+
+</div>
+
+  <div class="header3__nav-column">
+    
+  
+    
+  <div>
+    <p class="header3__nav-section-title ">События</p>
+    
+      <div class="header3__nav-section-items  ">
+        
+  
+  <a
+    class="header3__nav-section-item"
+    href="/lessons/calendar/2025/"
+  >
+    Календарь запуска курсов
+  </a>
+
+  <a
+    class="header3__nav-section-item"
+    href="/events/near/"
+  >
+    Календарь мероприятий
+  </a>
+
+      </div>
+    
+  </div>
+
+  
+
+
+    
+  
+    
+  <div>
+    <p class="header3__nav-section-title ">Другое</p>
+    
+      <div class="header3__nav-section-items  ">
+        
+    <a
+      class="header3__nav-section-item header3__nav-section-item_bold"
+      href="/subscription"
+    >
+      Подписка на курсы
+    </a>
+    <a
+      class="header3__nav-section-item"
+      href="/tests"
+    >
+      Проверьте свои знания
+    </a>
+
+      </div>
+    
+  </div>
+
+  
+
+
+  </div>
+
+
+
+
+          </div>
+          <div class="header3__hamburger-tabs-tab-content">
+            <div class="header3__nav-column">
+  
+  
+  
+    
+  <div>
+    <p class="header3__nav-section-title ">OTUS</p>
+    
+      <div class="header3__nav-section-items  ">
+        
+  
+    <a
+      class="header3__nav-section-item"
+      href="/about"
+    >
+      О компании
+    </a>
+
+    <a
+      class="header3__nav-section-item"
+      href="/smi/"
+    >
+      СМИ о нас
+    </a>
+
+    <a
+      class="header3__nav-section-item   js-stats"
+      href="/journal/"
+      target="_blank"
+      rel="noreferrer nofollow"
+      data-event="header;click_otus_journal"
+      data-goal="click_otus_journal"
+    >
+      OTUS Журнал
+    </a>
+
+    <a
+      class="header3__nav-section-item"
+      href="https://direct.otus.ru/"
+      target="_blank"
+      rel="noreferrer nofollow"
+    >
+      OTUS Директ
+    </a>
+
+    <a
+      class="header3__nav-section-item"
+      href="/legal/common/"
+    >
+      Сведения об образовательной организации
+    </a>
+  
+
+  <a
+    class="header3__nav-section-item"
+    href="/contacts/"
+  >
+    Контактная информация
+  </a>
+
+      </div>
+    
+  </div>
+
+  
+
+
+</div>
+<div class="header3__nav-column">
+  
+  
+  
+    
+  <div>
+    <p class="header3__nav-section-title ">Студентам</p>
+    
+      <div class="header3__nav-section-items  ">
+        
+  <a
+    class="header3__nav-section-item"
+    href="/reviews"
+  >
+    Отзывы
+  </a>
+
+  
+    <a
+      class="header3__nav-section-item"
+      target="_blank"
+      href="https://landing.otus.ru/about-otus"
+    >
+      Как выбрать курс
+    </a>
+    <a
+      class="header3__nav-section-item"
+      target="_blank"
+      href="https://landing.otus.ru/gallery"
+    >
+      Истории выпускников
+    </a>
+  
+
+  <a
+    class="header3__nav-section-item"
+    href="/instructors/"
+  >
+    Наши преподаватели
+  </a>
+
+  
+    <a
+      class="header3__nav-section-item"
+      href="/about/loyalty/"
+    >
+      Программа лояльности
+    </a>
+
+    <a
+      class="header3__nav-section-item"
+      href="/faq/"
+    >
+      Вопросы и ответы
+    </a>
+  
+
+      </div>
+    
+  </div>
+
+  
+
+
+</div>
+<div class="header3__nav-column">
+  
+  
+    
+  <div>
+    <p class="header3__nav-section-title ">B2B</p>
+    
+      <div class="header3__nav-section-items  ">
+        
+  <a
+    class="header3__nav-section-item"
+    href="/uslugi-kompaniyam/"
+  >
+    Услуги компаниям
+  </a>
+
+  
+    <a
+      class="header3__nav-section-item"
+      href="/corporate_program/"
+    >
+      Партнерские программы
+    </a>
+
+    <a
+      class="header3__nav-section-item"
+      href="/employers/all/"
+    >
+      Наши партнеры
+    </a>
+  
+
+      </div>
+    
+  </div>
+
+  
+
+
+</div>
+<div class="header3__nav-column">
+  
+  
+  
+    
+  <div>
+    <p class="header3__nav-section-title ">Преподавателям</p>
+    
+      <div class="header3__nav-section-items  ">
+        
+  <a
+    class="header3__nav-section-item"
+    href="/teach/"
+  >
+    Стать преподавателем
+  </a>
+
+  <a
+    class="header3__nav-section-item"
+    href="/instructors/"
+  >
+    Наши преподаватели
+  </a>
+
+  
+    <a
+      class="header3__nav-section-item"
+      href="/nest/dlja-prepodavatelej/"
+    >
+      База знаний
+    </a>
+  
+
+      </div>
+    
+  </div>
+
+  
+
+
+</div>
+
+          </div>
+          
+            <div class="header3__hamburger-tabs-tab-content header3__hamburger-tabs-tab-learning">
+              
+
+<div class="header3__user-courses ">
+  
+  <a class="header3__user-courses-title" href="/learning/">Мои курсы</a>
+
+  
+  
+
+  
+    
+      
+      
+    
+    <a
+  class="header3__user-courses-link "
+  href="/learning/278404/"
+>
+  <span class="header3__user-courses-link-text">C++ Developer. Professional</span>
+</a>
+  
+    
+      
+      
+    
+    <a
+  class="header3__user-courses-link "
+  href="/learning/438301/"
+>
+  <span class="header3__user-courses-link-text">Kotlin QA Engineer</span>
+</a>
+  
+    
+      
+      
+    
+    <a
+  class="header3__user-courses-link "
+  href="/learning/438304/"
+>
+  <span class="header3__user-courses-link-text">Автоматизированное тестирование веб-сервисов на Go</span>
+</a>
+  
+    
+      
+      
+    
+    <a
+  class="header3__user-courses-link "
+  href="/learning/441509/"
+>
+  <span class="header3__user-courses-link-text">SRE практики и инструменты</span>
+</a>
+  
+    
+      
+      
+    
+    <a
+  class="header3__user-courses-link "
+  href="/learning/438310/"
+>
+  <span class="header3__user-courses-link-text">Электроника и электротехника</span>
+</a>
+  
+    
+      
+      
+    
+    <a
+  class="header3__user-courses-link "
+  href="/learning/438311/"
+>
+  <span class="header3__user-courses-link-text">Системный аналитик. Basic</span>
+</a>
+  
+
+  
+    
+    
+    <a
+  class="header3__user-courses-link header3__user-courses-link_bold"
+  href="/learning/"
+>
+  <span class="header3__user-courses-link-text">Показать все (26)</span>
+</a>
+  
+</div>
+
+            </div>
+          
+        </div>
+        <div class="header3__hamburger-pagination">
+  <div
+    class="header3__hamburger-pagination-button header3__hamburger-pagination-button_prev"
+  >
+    <svg
+      width="24"
+      height="24"
+      viewBox="0 0 24 24"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M19.75 11.726h-15M13.7 5.701l6.05 6.024-6.05 6.025"
+        stroke="currentColor"
+        stroke-width="1.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      ></path>
+    </svg>
+  </div>
+  <div class="header3__hamburger-pagination-items"></div>
+  <div
+    class="header3__hamburger-pagination-button header3__hamburger-pagination-button_next"
+  >
+    <svg
+      width="24"
+      height="24"
+      viewBox="0 0 24 24"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M19.75 11.726h-15M13.7 5.701l6.05 6.024-6.05 6.025"
+        stroke="currentColor"
+        stroke-width="1.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      ></path>
+    </svg>
+  </div>
+</div>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+    </div>
+  </div>
+</header>
+
+                        
+                    
+                
+
+                
+                
+    <div class="title title_no-margin">
+    <div class="container">
+        <h1 class="title__text">Личный кабинет</h1>
+    </div>
+</div>
+    
+
+
+
+<div class="nav nav_mobile-fix no-print js-overflow-scroll">
+    <div class="nav__scroll js-overflow-scroll">
+        <div class="container container-overflow-auto">
+            <div class="nav__items">
+                <a href="/learning/" class="nav__item nav__item_active" title="Мои курсы">
+                    Мои курсы
+                </a>
+                
+                    <a href="/lk/subscription" class="nav__item" title="Подписка">
+                        Подписка
+                    </a>
+                
+                
+                    <a href="/lk/payment/" class="nav__item" title="Оплата">
+                        Оплата
+                    </a>
+                
+                <a
+                    href="/lk/biography/personal/"
+                    class="nav__item
+                            
+                            
+                            
+                            
+                            
+                            "
+                    title="О себе"
+                >
+                    О себе
+                </a>
+                
+                    <a
+                        href="/lk/invite/"
+                        class="nav__item"
+                        title="Приведи друга"
+                    >
+                        Приведи друга
+                    </a>
+                
+
+
+
+                
+                    
+                        <a href="/lk/employment/"
+                        class="nav__item nav__item_dot"
+                        title="Работа в компаниях">
+                            Работа в компаниях
+                            
+                            
+                                <div class="nav-dot js-overflow"
+                                    data-overflow-select=".js-overflow-scroll"
+                                    data-overflow-event="mouseover">
+    
+                                    <div class="nav-dot__content-container">
+                                        <div class="nav-dot__content">
+                                            Предложение от 90+ партнеров OTUS!
+                                        </div>
+                                    </div>
+                                </div>
+                            
+                        </a>
+                    
+                
+                <a 
+                    href="/lk/settings/auth/"
+                    class="nav__item"
+                    title="Настройки"
+                >
+                    Настройки
+                </a>
+                
+                    <a
+                        href="/lk/documents/"
+                        class="nav__item"
+                        title="Документы"
+                    >
+                        Документы
+                    </a>
+                
+            </div>
+        </div>
+    </div>
+</div>
+
+
+    
+    <div class="js-learning">
+        <div class="container container-overflow-auto">
+            
+                
+
+<div class="courses-list container-padding-top">
+    <a class="courses-list__item" href="/learning/" title="Мои курсы">Мои курсы</a>
+    <div class="courses-list__item courses-list__item_arrow">→</div>
+    <div class="courses-list__item courses-list__item_active">
+        Дизайн сетей ЦОД
+    </div>
+</div>
+
+            
+
+            <div class="learning__item__header learning__item-line">
+                
+                    <div class="learning__item learning__item_inline">
+                        <span class="learning-cert__header-small">Период обучения</span>
+                        <div class="learning-cert__text">
+                            
+                                26 февраля — 16 июня
+                            
+                        </div>
+                    </div>
+                
+
+
+                
+
+                
+
+                
+                    <div class="learning__item learning__item_inline">
+                        <span class="learning-cert__header-small">Статус группы</span>
+                        <div class="learning-cert__text">
+                            
+                                Завершила обучение
+                            
+                        </div>
+                    </div>
+                
+
+                
+
+                <div class="learning__item learning__item__course-page learning__item_inline">
+                    <span class="learning-cert__header-small">Страница курса</span>
+                    <div class="learning-cert__text">
+                        <a href="/lessons/network_design/" title="Перейти">Перейти</a>
+                    </div>
+                </div>
+
+                
+                    
+                
+
+                
+
+                
+
+                
+
+                
+
+                
+
+                
+
+                
+                
+            </div>
+        </div>
+
+        
+            
+
+
+            
+
+
+            
+
+            
+                <div class="container container-overflow-auto learning__block">
+                    <div class="learning-schedule">
+                        <span class="learning-schedule__header-big">Занятия</span>
+                        
+                            <div class="container-padding-bottom-half">
+                                <div class="tabs-scroll">
+                                    <div class="schedule_tabs tabs_full js-tabs" data-ac="schedule_tab-active">
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                            <div class="schedule_tab">
+                                                <div class="js-schedule-tab schedule_tab__element js-tab schedule_tab-active"
+                                                     data-month="1"
+                                                     data-hide=".learning-schedule__items .js-lesson, .js-step-info, .js-certificate-tab, .js-simulators-tab"
+                                                     data-show=".learning-schedule__items .js-lesson[data-month=&quot;1&quot;], .js-step-info[data-month=&quot;1&quot;]"
+                                                >
+                                                    1
+                                                    
+                                                        месяц
+                                                    
+                                                </div>
+                                            </div>
+                                        
+                                            <div class="schedule_tab">
+                                                <div class="js-schedule-tab schedule_tab__element js-tab"
+                                                     data-month="2"
+                                                     data-hide=".learning-schedule__items .js-lesson, .js-step-info, .js-certificate-tab, .js-simulators-tab"
+                                                     data-show=".learning-schedule__items .js-lesson[data-month=&quot;2&quot;], .js-step-info[data-month=&quot;2&quot;]"
+                                                >
+                                                    2
+                                                    
+                                                        месяц
+                                                    
+                                                </div>
+                                            </div>
+                                        
+                                            <div class="schedule_tab">
+                                                <div class="js-schedule-tab schedule_tab__element js-tab"
+                                                     data-month="3"
+                                                     data-hide=".learning-schedule__items .js-lesson, .js-step-info, .js-certificate-tab, .js-simulators-tab"
+                                                     data-show=".learning-schedule__items .js-lesson[data-month=&quot;3&quot;], .js-step-info[data-month=&quot;3&quot;]"
+                                                >
+                                                    3
+                                                    
+                                                        месяц
+                                                    
+                                                </div>
+                                            </div>
+                                        
+                                        
+                                            <div class="schedule_tab">
+                                                <div class="schedule_tab__element js-tab"
+                                                     data-hide=".learning-schedule__items .js-lesson, .js-step-info, .js-certificate-tab, .js-simulators-tab"
+                                                     data-show=".learning-schedule__items .js-lesson[data-project-lesson=&quot;True&quot;], .js-step-info[data-project-info=&quot;True&quot;]"
+                                                >
+                                                    Проектная работа
+                                                </div>
+                                            </div>
+                                        
+                                        
+                                    </div>
+                                </div>
+                            </div>
+
+                            
+
+                            
+                                
+                                    <div class="js-step-info learning__month-buy-buttons "
+                                            data-month="1">
+                                        
+                                            <button class="button button_gray button_no-hover learning__month-buy-button">
+                                                Оплачен
+                                            </button>
+                                        
+                                        
+                                            
+
+
+    <a
+    
+        class="button learning__month-buy-button learning__month-buy-button-how-learn"
+        href="https://otusmetodist.yonote.ru/share/6b5a2486-d8b2-4482-99e4-1b45960d04d0/doc/kak-uchitsya-ili-kurs-nachinayushih-otus-heroes-2ZFPH1houb"
+        target="_blank"
+    >
+        Как учиться в OTUS
+        <svg
+  width="16"
+  height="16"
+  viewBox="0 0 16 16"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+  class="learning__month-buy-button-ic-question"
+>
+  <path
+    d="M7.04199 9.57715C7.04199 9.14421 7.0957 8.79915 7.20312 8.54199C7.31055 8.28483 7.52214 8.00326 7.83789 7.69727C8.1569 7.38802 8.35872 7.16829 8.44336 7.03809C8.57357 6.83952 8.63867 6.62467 8.63867 6.39355C8.63867 6.08757 8.56217 5.85482 8.40918 5.69531C8.25944 5.53255 8.03809 5.45117 7.74512 5.45117C7.46517 5.45117 7.23893 5.53092 7.06641 5.69043C6.89714 5.84668 6.8125 6.0599 6.8125 6.33008H5.62598C5.63249 5.75391 5.8278 5.29818 6.21191 4.96289C6.59928 4.6276 7.11035 4.45996 7.74512 4.45996C8.39941 4.45996 8.90885 4.62598 9.27344 4.95801C9.64128 5.29004 9.8252 5.75391 9.8252 6.34961C9.8252 6.88021 9.5778 7.40267 9.08301 7.91699L8.48242 8.50781C8.26758 8.75195 8.1569 9.1084 8.15039 9.57715H7.04199ZM6.95898 11.0957C6.95898 10.9036 7.01921 10.749 7.13965 10.6318C7.26009 10.5114 7.42285 10.4512 7.62793 10.4512C7.83626 10.4512 8.00065 10.513 8.12109 10.6367C8.24154 10.7572 8.30176 10.9102 8.30176 11.0957C8.30176 11.2747 8.24316 11.4245 8.12598 11.5449C8.00879 11.6654 7.84277 11.7256 7.62793 11.7256C7.41309 11.7256 7.24707 11.6654 7.12988 11.5449C7.01595 11.4245 6.95898 11.2747 6.95898 11.0957Z"
+    fill="currentColor"
+  />
+  <circle cx="8" cy="8" r="7.5" stroke="currentColor" />
+</svg>
+
+    </a>
+
+
+                                        
+                                    </div>
+                                
+                                    <div class="js-step-info learning__month-buy-buttons hide"
+                                            data-month="2">
+                                        
+                                            <button class="button button_gray button_no-hover learning__month-buy-button">
+                                                Оплачен
+                                            </button>
+                                        
+                                        
+                                            
+
+
+    <a
+    
+        class="button learning__month-buy-button learning__month-buy-button-how-learn"
+        href="https://otusmetodist.yonote.ru/share/6b5a2486-d8b2-4482-99e4-1b45960d04d0/doc/kak-uchitsya-ili-kurs-nachinayushih-otus-heroes-2ZFPH1houb"
+        target="_blank"
+    >
+        Как учиться в OTUS
+        <svg
+  width="16"
+  height="16"
+  viewBox="0 0 16 16"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+  class="learning__month-buy-button-ic-question"
+>
+  <path
+    d="M7.04199 9.57715C7.04199 9.14421 7.0957 8.79915 7.20312 8.54199C7.31055 8.28483 7.52214 8.00326 7.83789 7.69727C8.1569 7.38802 8.35872 7.16829 8.44336 7.03809C8.57357 6.83952 8.63867 6.62467 8.63867 6.39355C8.63867 6.08757 8.56217 5.85482 8.40918 5.69531C8.25944 5.53255 8.03809 5.45117 7.74512 5.45117C7.46517 5.45117 7.23893 5.53092 7.06641 5.69043C6.89714 5.84668 6.8125 6.0599 6.8125 6.33008H5.62598C5.63249 5.75391 5.8278 5.29818 6.21191 4.96289C6.59928 4.6276 7.11035 4.45996 7.74512 4.45996C8.39941 4.45996 8.90885 4.62598 9.27344 4.95801C9.64128 5.29004 9.8252 5.75391 9.8252 6.34961C9.8252 6.88021 9.5778 7.40267 9.08301 7.91699L8.48242 8.50781C8.26758 8.75195 8.1569 9.1084 8.15039 9.57715H7.04199ZM6.95898 11.0957C6.95898 10.9036 7.01921 10.749 7.13965 10.6318C7.26009 10.5114 7.42285 10.4512 7.62793 10.4512C7.83626 10.4512 8.00065 10.513 8.12109 10.6367C8.24154 10.7572 8.30176 10.9102 8.30176 11.0957C8.30176 11.2747 8.24316 11.4245 8.12598 11.5449C8.00879 11.6654 7.84277 11.7256 7.62793 11.7256C7.41309 11.7256 7.24707 11.6654 7.12988 11.5449C7.01595 11.4245 6.95898 11.2747 6.95898 11.0957Z"
+    fill="currentColor"
+  />
+  <circle cx="8" cy="8" r="7.5" stroke="currentColor" />
+</svg>
+
+    </a>
+
+
+                                        
+                                    </div>
+                                
+                                    <div class="js-step-info learning__month-buy-buttons hide"
+                                            data-month="3">
+                                        
+                                            <button class="button button_gray button_no-hover learning__month-buy-button">
+                                                Оплачен
+                                            </button>
+                                        
+                                        
+                                            
+
+
+    <a
+    
+        class="button learning__month-buy-button learning__month-buy-button-how-learn"
+        href="https://otusmetodist.yonote.ru/share/6b5a2486-d8b2-4482-99e4-1b45960d04d0/doc/kak-uchitsya-ili-kurs-nachinayushih-otus-heroes-2ZFPH1houb"
+        target="_blank"
+    >
+        Как учиться в OTUS
+        <svg
+  width="16"
+  height="16"
+  viewBox="0 0 16 16"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+  class="learning__month-buy-button-ic-question"
+>
+  <path
+    d="M7.04199 9.57715C7.04199 9.14421 7.0957 8.79915 7.20312 8.54199C7.31055 8.28483 7.52214 8.00326 7.83789 7.69727C8.1569 7.38802 8.35872 7.16829 8.44336 7.03809C8.57357 6.83952 8.63867 6.62467 8.63867 6.39355C8.63867 6.08757 8.56217 5.85482 8.40918 5.69531C8.25944 5.53255 8.03809 5.45117 7.74512 5.45117C7.46517 5.45117 7.23893 5.53092 7.06641 5.69043C6.89714 5.84668 6.8125 6.0599 6.8125 6.33008H5.62598C5.63249 5.75391 5.8278 5.29818 6.21191 4.96289C6.59928 4.6276 7.11035 4.45996 7.74512 4.45996C8.39941 4.45996 8.90885 4.62598 9.27344 4.95801C9.64128 5.29004 9.8252 5.75391 9.8252 6.34961C9.8252 6.88021 9.5778 7.40267 9.08301 7.91699L8.48242 8.50781C8.26758 8.75195 8.1569 9.1084 8.15039 9.57715H7.04199ZM6.95898 11.0957C6.95898 10.9036 7.01921 10.749 7.13965 10.6318C7.26009 10.5114 7.42285 10.4512 7.62793 10.4512C7.83626 10.4512 8.00065 10.513 8.12109 10.6367C8.24154 10.7572 8.30176 10.9102 8.30176 11.0957C8.30176 11.2747 8.24316 11.4245 8.12598 11.5449C8.00879 11.6654 7.84277 11.7256 7.62793 11.7256C7.41309 11.7256 7.24707 11.6654 7.12988 11.5449C7.01595 11.4245 6.95898 11.2747 6.95898 11.0957Z"
+    fill="currentColor"
+  />
+  <circle cx="8" cy="8" r="7.5" stroke="currentColor" />
+</svg>
+
+    </a>
+
+
+                                        
+                                    </div>
+                                
+                                
+
+
+    <div class="js-step-info learning__month-buy-buttons hide" data-project-info="True">
+        
+            <button class="button button_gray button_no-hover learning__month-buy-button">Оплачено</button>
+        
+        
+            
+
+
+    <a
+    
+        class="button learning__month-buy-button learning__month-buy-button-how-learn"
+        href="https://otusmetodist.yonote.ru/share/6b5a2486-d8b2-4482-99e4-1b45960d04d0/doc/kak-uchitsya-ili-kurs-nachinayushih-otus-heroes-2ZFPH1houb"
+        target="_blank"
+    >
+        Как учиться в OTUS
+        <svg
+  width="16"
+  height="16"
+  viewBox="0 0 16 16"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+  class="learning__month-buy-button-ic-question"
+>
+  <path
+    d="M7.04199 9.57715C7.04199 9.14421 7.0957 8.79915 7.20312 8.54199C7.31055 8.28483 7.52214 8.00326 7.83789 7.69727C8.1569 7.38802 8.35872 7.16829 8.44336 7.03809C8.57357 6.83952 8.63867 6.62467 8.63867 6.39355C8.63867 6.08757 8.56217 5.85482 8.40918 5.69531C8.25944 5.53255 8.03809 5.45117 7.74512 5.45117C7.46517 5.45117 7.23893 5.53092 7.06641 5.69043C6.89714 5.84668 6.8125 6.0599 6.8125 6.33008H5.62598C5.63249 5.75391 5.8278 5.29818 6.21191 4.96289C6.59928 4.6276 7.11035 4.45996 7.74512 4.45996C8.39941 4.45996 8.90885 4.62598 9.27344 4.95801C9.64128 5.29004 9.8252 5.75391 9.8252 6.34961C9.8252 6.88021 9.5778 7.40267 9.08301 7.91699L8.48242 8.50781C8.26758 8.75195 8.1569 9.1084 8.15039 9.57715H7.04199ZM6.95898 11.0957C6.95898 10.9036 7.01921 10.749 7.13965 10.6318C7.26009 10.5114 7.42285 10.4512 7.62793 10.4512C7.83626 10.4512 8.00065 10.513 8.12109 10.6367C8.24154 10.7572 8.30176 10.9102 8.30176 11.0957C8.30176 11.2747 8.24316 11.4245 8.12598 11.5449C8.00879 11.6654 7.84277 11.7256 7.62793 11.7256C7.41309 11.7256 7.24707 11.6654 7.12988 11.5449C7.01595 11.4245 6.95898 11.2747 6.95898 11.0957Z"
+    fill="currentColor"
+  />
+  <circle cx="8" cy="8" r="7.5" stroke="currentColor" />
+</svg>
+
+    </a>
+
+
+        
+    </div>
+
+                                
+                            
+                            <div class="js-certificate-tab learning-cert-tab hide">
+                                <div class="container__row">
+                                    <div class="container__col container__col_5 container__col_md-6 container__col_sm-12">
+                                        <p class="learning-cert-tab__text">
+                                            
+                                                При успешном завершении курса слушатели получают сертификат об окончании курса.
+                                                <br/><br/>
+                                                Для получения сертификата необходимо полностью оплатить курс.
+                                                <br/><br/>
+                                                В сертификате указывается количество принятых домашних заданий и тема проектной работы, если она была защищена.
+                                            
+                                        </p>
+                                    </div>
+                                    <div class="container__col container__col_1 container__col_md-0"></div>
+                                    <div class="container__col container__col_6 container__col_md-6 container__col_sm-12">
+                                        
+                                            
+                                                <a href="/certificate/d28ddfe14fec450e8896b70256e43794/"
+                                                target="_blank" class="learning-cert-tab__link">
+                                            
+                                                    
+                                                    <div class="hide-sm">
+                                                        
+
+
+
+
+    
+
+
+    
+
+
+<div class="certificate2  certificate2_border certificate2_right"
+     data-markup
+     data-markup-w="2816"
+     data-markup-h="1980"
+     data-max-width="1100"
+     data-disable-width="false"
+     data-disable-height="true"
+     data-markup-match-media="(min-width: 768px)"
+>
+    <div class="certificate2__wrapper">
+        <div class="certificate2__content">
+            <div class="certificate2__info">
+                <div class="certificate2__bg ic-cert-background"></div>
+                <div class="certificate2__totem ic-cert-totem"></div>
+                <div class="certificate2__header">
+                    <div class="certificate2__header-logo ic-logo"></div>
+                    <p class="certificate2__header-text">
+                        онлайн-образование
+                    </p>
+                </div>
+                <p class="certificate2__title">
+                    Сертификат №2758-371579
+                </p>
+                <p class="certificate2__name">
+                    Александр Филимонов
+                </p>
+                <p class="certificate2__description">
+                    Успешно окончил курс <b>«Дизайн сетей ЦОД»</b>,<br/> пройдя обучение
+                        
+                            с 26 февраля 2025 г. по 16 июня 2025 г.
+                        
+                        
+                            <br/>
+                            в объеме 92 академических часа.
+                    
+                    
+                        <br/>
+                        <b>
+                            Выполнено практических заданий: 0 из 8
+                        </b>
+                    
+                    
+                    
+                </p>
+            </div>
+            <div class="certificate2__signing">
+                <p class="certificate2__organization">
+                    Общество с ограниченной ответственностью “Отус Онлайн-Образование”
+                </p>
+                <div class="certificate2-official">
+                    
+                        <div class="certificate2-official__date">
+                            <p class="certificate2-official__date-text">
+                                <b>Дата выдачи</b>:<br/>
+                                16 июня 2025 г.
+                            </p>
+                        </div>
+                    
+                    <div class="certificate2-official__city">
+                        <p class="certificate2-official__city-text">
+                            <b>Город</b>:<br/>
+                            Москва
+                        </p>
+                    </div>
+                    <div class="certificate2-official__signer">
+                        <p class="certificate2-official__signer-text">
+                            Зам. директора департамента образования<br/>ООО “Отус Онлайн-Образование”<br/>Вдовиченко М.M.
+                        </p>
+                        
+                            <div class="certificate2-official__sign ic ic-vdovichenko-sign"></div>
+                        
+                        
+                            <div class="certificate2-official__stamp ic ic-cert-stamp"></div>
+                        
+                    </div>
+                </div>
+                <div class="certificate2__license">
+                    Лицензия на осуществление образовательной деятельности<br/>№ 039825 от 28 декабря 2018 года.
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+                                                    </div>
+                                                    <div class="show-sm">
+                                                        
+
+
+
+
+    
+
+
+    
+
+
+<div class="certificate2  certificate2_border certificate2_right"
+     data-markup
+     data-markup-w="1344"
+     data-markup-h="945"
+     data-max-width="1100"
+     data-disable-width="false"
+     data-disable-height="true"
+     data-markup-match-media="(max-width: 768px)"
+>
+    <div class="certificate2__wrapper">
+        <div class="certificate2__content">
+            <div class="certificate2__info">
+                <div class="certificate2__bg ic-cert-background"></div>
+                <div class="certificate2__totem ic-cert-totem"></div>
+                <div class="certificate2__header">
+                    <div class="certificate2__header-logo ic-logo"></div>
+                    <p class="certificate2__header-text">
+                        онлайн-образование
+                    </p>
+                </div>
+                <p class="certificate2__title">
+                    Сертификат №2758-371579
+                </p>
+                <p class="certificate2__name">
+                    Александр Филимонов
+                </p>
+                <p class="certificate2__description">
+                    Успешно окончил курс <b>«Дизайн сетей ЦОД»</b>,<br/> пройдя обучение
+                        
+                            с 26 февраля 2025 г. по 16 июня 2025 г.
+                        
+                        
+                            <br/>
+                            в объеме 92 академических часа.
+                    
+                    
+                        <br/>
+                        <b>
+                            Выполнено практических заданий: 0 из 8
+                        </b>
+                    
+                    
+                    
+                </p>
+            </div>
+            <div class="certificate2__signing">
+                <p class="certificate2__organization">
+                    Общество с ограниченной ответственностью “Отус Онлайн-Образование”
+                </p>
+                <div class="certificate2-official">
+                    
+                        <div class="certificate2-official__date">
+                            <p class="certificate2-official__date-text">
+                                <b>Дата выдачи</b>:<br/>
+                                16 июня 2025 г.
+                            </p>
+                        </div>
+                    
+                    <div class="certificate2-official__city">
+                        <p class="certificate2-official__city-text">
+                            <b>Город</b>:<br/>
+                            Москва
+                        </p>
+                    </div>
+                    <div class="certificate2-official__signer">
+                        <p class="certificate2-official__signer-text">
+                            Зам. директора департамента образования<br/>ООО “Отус Онлайн-Образование”<br/>Вдовиченко М.M.
+                        </p>
+                        
+                            <div class="certificate2-official__sign ic ic-vdovichenko-sign"></div>
+                        
+                        
+                            <div class="certificate2-official__stamp ic ic-cert-stamp"></div>
+                        
+                    </div>
+                </div>
+                <div class="certificate2__license">
+                    Лицензия на осуществление образовательной деятельности<br/>№ 039825 от 28 декабря 2018 года.
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+                                                    </div>
+                                                </a>
+                                        
+                                    </div>
+                                </div>
+                            </div>
+                        
+
+                        <div class="learning-schedule__items">
+                            
+
+                            
+
+                            
+                                
+                                    
+
+
+<div class="js-lesson learning-near learning-near_bar"
+     data-id="97659"
+     
+        data-month="1"
+     
+
+>
+    <div class="learning-near__main">
+        
+            <div class="learning-near__header learning-near__header_table">
+                <div class="learning-near__header-link">
+                    <div class="learning-near__number">1</div>
+                </div>
+                <a href="#" class="learning-near__header-link js-learning-open" data-id="97659">
+                    <span class="learning-near__header-text">Вводное занятие</span>
+                    
+                </a>
+            </div>
+        
+    </div>
+
+    <div class="learning-near__content js-learning-opened hide" data-id="97659">
+        
+            <div class="learning-near__item">
+                <h2 class="learning-near__header">Цели занятия</h2>
+                <div class="learning-near__desc">
+                    <p>знакомство с преподавателями и курсом,<br>форматом выполнения домашних работ,<br>требованиями и условиями их выполнения.</p>
+                </div>
+            </div>
+        
+        
+            <div class="learning-near__item">
+                <h2 class="learning-near__header">Краткое содержание</h2>
+                <div class="learning-near__desc">
+                    <p>знакомство со средой выполнения самостоятельных работ;<br>разбор примера выполнения самостоятельной работы;<br>оформление на языке Markdown;<br>ответы на вопросы.</p>
+                </div>
+            </div>
+        
+
+        
+            <div class="learning-near__item">
+                <h2 class="learning-near__header">Результаты</h2>
+                <div class="learning-near__desc">
+                    <p>конспект лекции</p>
+                </div>
+            </div>
+        
+
+        
+            <div class="learning-near__item">
+                <h2 class="learning-near__header">Преподаватель</h2>
+                <div class="learning-near__desc">
+                    <p>Роман Помазанов</p>
+                </div>
+            </div>
+        
+
+        
+            <div class="learning-near__item">
+                <h2 class="learning-near__header">Компетенции</h2>
+                <div class="learning-near__desc">
+                    <ul class="learning-near__item__competencies">
+                        
+                            <li>
+                                Общие IT-знания (сети)
+                                <ul class="learning-near__item__competencies__skills">
+                                    
+                                        <li>- понимание требований приложений к сети в современном ЦОД</li>
+                                    
+                                        <li>- понимание работы  виртуализации</li>
+                                    
+                                </ul>
+                            </li>
+                        
+                    </ul>
+                </div>
+            </div>
+        
+
+        
+            
+                
+                    <div name=124358 class="learning-near__item-group">
+                        <div class="learning-near__item">
+                            <h2 class="learning-near__header">Дата и время</h2>
+                            
+                                <div class="text text_default">
+                                    26 февраля, среда в 20:00
+                                </div>
+                            
+                            <div class="text text_default">
+                                Длительность занятия: 90 минут
+                            </div>
+                        </div>
+
+                        
+
+
+                        
+                    </div>
+                
+            
+
+            
+                
+
+
+    
+        
+            <div class="learning-near__item">
+                <h2 class="learning-near__header">Материалы</h2>
+                
+                    
+
+
+    
+
+
+<div class="js-media-player media-player media-player_with-items"
+     data-without-default="true"
+     data-entity-id="97659"
+>
+    <div class="media-player__contents">
+        <div class="media-player__content">
+            <div class="media-player__content-box js-media-player-box">
+                
+            </div>
+        </div>
+        
+            
+        
+            
+        
+            
+                <script type="text/html" data-id="741440" class="js-media-player-content">
+                    
+    
+
+
+
+<div class="media-file">
+    
+        <div class="media-file__vertical">
+            <div class="media-file__vertical-box">
+                <video 
+                    controls
+                    controlsList="nodownload"
+                    oncontextmenu="return false;"
+                    width="100%"
+                    height="100%"
+                    class="video-js vjs-16-9 vjs-big-play-centered"
+                    data-boomstream-src="https://play.boomstream.com/b82nEVMO"
+                >
+                    
+                    Тег video не поддерживается вашим браузером
+                </video>
+            </div>
+        </div>
+    
+</div>
+
+
+                </script>
+            
+        
+            
+        
+            
+        
+            
+        
+    </div>
+    
+        <div class="media-player__items">
+            <div class="media-player__items__content js-media-player-items">
+                
+    
+
+    
+
+                
+                    
+                
+                    
+                
+                    
+                        <div data-id="741440"
+                            data-is-video="true"
+                            data-ts="1740618281"
+                            class="js-media-player-item media-player__item"
+                        >
+                            <div class="media-player__item-img ic ic-logo ic-media-file"
+                                style="">
+                                
+                                    <div class="media-player__item-webinar-block">
+                                        <div class="media-player__item-webinar-title">
+                                            Вебинар
+                                        </div>
+                                    </div>
+                                
+                            </div>
+                            
+                            <div class="media-player__item-text">
+                                
+                                
+                                <div class="media-player__item-title">Сетевой инженер-ЦОД-2025-02_Вводное занятие.mp4</div>
+                                <div class="media-player__item-type">
+                                    Запись вебинара,
+                                        27.02.2025
+                                </div>
+                                
+                            </div>
+                            <div class="media-player__item-signals js-signals">
+                                
+                            </div>
+                        </div>
+                    
+                
+                    
+                
+                    
+                
+                    
+                
+            </div>
+        </div>
+    
+</div>
+                
+            </div>
+        
+    
+
+
+
+
+            
+        
+
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+    </div>
+</div>
+
+                                
+                            
+                                
+                                             
+        
+
+        
+    </body>
+</html>
+

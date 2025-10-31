@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>OTUS Harvester</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main id="app">
+      <header>
+        <h1>OTUS Harvester</h1>
+        <p class="subtitle">Collect lesson assets from the current page.</p>
+      </header>
+
+      <section class="controls">
+        <label class="destination">
+          <span>Output prefix</span>
+          <input id="outputPrefix" type="text" placeholder="otus_lessons" />
+        </label>
+        <div class="buttons">
+          <button id="startBtn" class="primary">Start</button>
+          <button id="stopBtn" class="secondary" disabled>Stop</button>
+        </div>
+      </section>
+
+      <section class="status">
+        <div id="statusText">Idle</div>
+        <div id="progress"></div>
+      </section>
+
+      <section class="log">
+        <h2>Log</h2>
+        <pre id="logContainer"></pre>
+      </section>
+    </main>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>
+
