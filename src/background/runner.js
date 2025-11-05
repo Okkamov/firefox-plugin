@@ -263,7 +263,7 @@ const Runner = (() => {
       );
 
       if (!primaryChunk || isBetterResolution(resolution, primaryChunk.resolution)) {
-        primaryChunk = { resolution, body: chunk.body };
+        primaryChunk = { resolution, body: chunk.body, url: chunk.url };
       }
     }
 
@@ -277,6 +277,18 @@ const Runner = (() => {
           primaryChunk.resolution ? ` (${primaryChunk.resolution})` : ''
         } для медиа ${media.index + 1}`
       );
+
+      try {
+        await downloadOutFileFromChunklist({
+          mediaFolder,
+          chunk: primaryChunk,
+          playbackKey,
+          playlistUrl,
+        });
+      } catch (error) {
+        State.logLesson(`Не удалось собрать out.mp4: ${error.message}`);
+        Logger.error('Failed to assemble out.mp4', error);
+      }
     }
   }
 
@@ -360,6 +372,323 @@ const Runner = (() => {
       }
     }
     return assets;
+  }
+
+  function parseAttributeList(attributeLine) {
+    const attributes = {};
+    const regex = /([A-Z0-9\-]+)=(("[^"]*")|[^,]*)/gi;
+    let match;
+    while ((match = regex.exec(attributeLine)) !== null) {
+      const key = match[1].toUpperCase();
+      let value = match[2] || '';
+      value = value.trim();
+      if (value.startsWith('"') && value.endsWith('"')) {
+        value = value.slice(1, -1);
+      }
+      attributes[key] = value;
+    }
+    return attributes;
+  }
+
+  function parseChunklistMetadata(body) {
+    const segments = [];
+    let keyInfo = null;
+    let mediaSequence = 0;
+
+    const lines = body.split(/\r?\n/);
+    for (const rawLine of lines) {
+      const line = rawLine.trim();
+      if (!line) {
+        continue;
+      }
+      if (line.startsWith('#EXT-X-MEDIA-SEQUENCE')) {
+        const parts = line.split(':', 2);
+        if (parts.length === 2) {
+          const value = parseInt(parts[1].trim(), 10);
+          if (!Number.isNaN(value)) {
+            mediaSequence = value;
+          }
+        }
+      } else if (line.startsWith('#EXT-X-KEY')) {
+        const attrs = parseAttributeList(line);
+        keyInfo = {
+          method: attrs.METHOD || null,
+          uri: attrs.URI || null,
+          iv: attrs.IV || null,
+        };
+      } else if (!line.startsWith('#')) {
+        segments.push(line);
+      }
+    }
+
+    return { segments, keyInfo, mediaSequence };
+  }
+
+  function resolveResourceUrl(reference, chunkUrl, playlistUrl) {
+    if (!reference) {
+      return null;
+    }
+    try {
+      return new URL(reference, chunkUrl).toString();
+    } catch (error) {
+      Logger.debug('Failed to resolve URL relative to chunklist', {
+        reference,
+        base: chunkUrl,
+        error,
+      });
+    }
+
+    if (playlistUrl) {
+      try {
+        return new URL(reference, playlistUrl).toString();
+      } catch (error) {
+        Logger.debug('Failed to resolve URL relative to playlist', {
+          reference,
+          base: playlistUrl,
+          error,
+        });
+      }
+    }
+
+    return reference;
+  }
+
+  function tryDecodeKeyString(text) {
+    if (!text) {
+      return null;
+    }
+
+    const trimmed = String(text).trim();
+    if (!trimmed) {
+      return null;
+    }
+
+    const base64Candidate = trimmed.replace(/\s+/g, '');
+    try {
+      const decoded = atob(base64Candidate);
+      if (decoded.length === 16) {
+        const bytes = new Uint8Array(16);
+        for (let index = 0; index < 16; index += 1) {
+          bytes[index] = decoded.charCodeAt(index);
+        }
+        return bytes;
+      }
+    } catch (error) {
+      // ignore base64 errors
+    }
+
+    let hexCandidate = trimmed.replace(/^0x/i, '');
+    hexCandidate = hexCandidate.replace(/\s+/g, '');
+    if (hexCandidate.length === 32) {
+      try {
+        const bytes = new Uint8Array(16);
+        for (let index = 0; index < 16; index += 1) {
+          const byteHex = hexCandidate.slice(index * 2, index * 2 + 2);
+          bytes[index] = parseInt(byteHex, 16);
+        }
+        return bytes;
+      } catch (error) {
+        // ignore hex errors
+      }
+    }
+
+    if (trimmed.length === 16) {
+      return new TextEncoder().encode(trimmed);
+    }
+
+    return null;
+  }
+
+  function collectKeyCandidates(value, bucket) {
+    if (!value) {
+      return;
+    }
+
+    if (typeof value === 'string') {
+      bucket.push(value);
+      return;
+    }
+
+    if (Array.isArray(value)) {
+      value.forEach((item) => collectKeyCandidates(item, bucket));
+      return;
+    }
+
+    if (typeof value === 'object') {
+      Object.values(value).forEach((item) => collectKeyCandidates(item, bucket));
+    }
+  }
+
+  async function resolvePlaybackKeyBytes(playbackKey, keyInfo, chunkUrl, playlistUrl) {
+    if (!keyInfo || !keyInfo.method || keyInfo.method.toUpperCase() !== 'AES-128') {
+      return null;
+    }
+
+    if (playbackKey) {
+      if (typeof playbackKey === 'string') {
+        const direct = tryDecodeKeyString(playbackKey);
+        if (direct) {
+          return direct;
+        }
+        try {
+          const parsed = JSON.parse(playbackKey);
+          const candidates = [];
+          collectKeyCandidates(parsed, candidates);
+          for (const candidate of candidates) {
+            const decoded = tryDecodeKeyString(candidate);
+            if (decoded) {
+              return decoded;
+            }
+          }
+        } catch (error) {
+          // not JSON, ignore
+        }
+      }
+    }
+
+    if (keyInfo.uri) {
+      const resolvedKeyUrl = resolveResourceUrl(keyInfo.uri, chunkUrl, playlistUrl);
+      if (resolvedKeyUrl) {
+        try {
+          const response = await fetch(resolvedKeyUrl, { credentials: 'include' });
+          if (!response.ok) {
+            throw new Error(`HTTP ${response.status}`);
+          }
+          const buffer = await response.arrayBuffer();
+          if (buffer.byteLength >= 16) {
+            return new Uint8Array(buffer.slice(0, 16));
+          }
+          const decoded = tryDecodeKeyString(new TextDecoder().decode(new Uint8Array(buffer)));
+          if (decoded) {
+            return decoded;
+          }
+        } catch (error) {
+          Logger.warn('Не удалось получить ключ расшифровки по URI', {
+            uri: keyInfo.uri,
+            resolvedKeyUrl,
+            error,
+          });
+        }
+      }
+    }
+
+    return null;
+  }
+
+  function parseIv(ivString, sequenceNumber) {
+    if (!ivString) {
+      const iv = new Uint8Array(16);
+      const view = new DataView(iv.buffer);
+      const high = Math.floor(sequenceNumber / 0x100000000);
+      const low = sequenceNumber >>> 0;
+      view.setUint32(8, high, false);
+      view.setUint32(12, low, false);
+      return iv;
+    }
+
+    let cleaned = ivString.trim();
+    if (cleaned.startsWith('0x') || cleaned.startsWith('0X')) {
+      cleaned = cleaned.slice(2);
+    }
+    if (cleaned.length % 2 === 1) {
+      cleaned = `0${cleaned}`;
+    }
+
+    const bytes = new Uint8Array(16);
+    const endOffset = Math.min(cleaned.length / 2, 16);
+    for (let index = 0; index < endOffset; index += 1) {
+      const byteHex = cleaned.slice(cleaned.length - (index + 1) * 2, cleaned.length - index * 2);
+      bytes[15 - index] = parseInt(byteHex, 16);
+    }
+    return bytes;
+  }
+
+  async function downloadOutFileFromChunklist({ mediaFolder, chunk, playbackKey, playlistUrl }) {
+    const metadata = parseChunklistMetadata(chunk.body);
+    if (!metadata.segments.length) {
+      State.logLesson('chunklist не содержит сегментов, пропуск сборки out.mp4');
+      return;
+    }
+
+    let keyBytes = null;
+    if (metadata.keyInfo && metadata.keyInfo.method) {
+      keyBytes = await resolvePlaybackKeyBytes(
+        playbackKey,
+        metadata.keyInfo,
+        chunk.url,
+        playlistUrl
+      );
+      if (metadata.keyInfo.method.toUpperCase() === 'AES-128' && !keyBytes) {
+        State.logLesson('Не удалось получить ключ для расшифровки, пропуск out.mp4');
+        return;
+      }
+    }
+
+    let cryptoKey = null;
+    if (keyBytes) {
+      try {
+        cryptoKey = await crypto.subtle.importKey('raw', keyBytes, { name: 'AES-CBC' }, false, ['decrypt']);
+      } catch (error) {
+        State.logLesson(`Не удалось подготовить ключ шифрования: ${error.message}`);
+        return;
+      }
+    }
+
+    State.logLesson(
+      `Начата загрузка сегментов для out.mp4 (${metadata.segments.length} шт.)`
+    );
+
+    const segmentBuffers = [];
+    let totalSize = 0;
+
+    for (let index = 0; index < metadata.segments.length; index += 1) {
+      ensureNotCancelled();
+      const reference = metadata.segments[index];
+      const url = resolveResourceUrl(reference, chunk.url, playlistUrl);
+
+      let response;
+      try {
+        response = await fetch(url, { credentials: 'include' });
+      } catch (error) {
+        throw new Error(`Не удалось загрузить сегмент ${index + 1}: ${error.message}`);
+      }
+
+      if (!response.ok) {
+        throw new Error(`Не удалось загрузить сегмент ${index + 1}: HTTP ${response.status}`);
+      }
+
+      let data = await response.arrayBuffer();
+      if (cryptoKey) {
+        const iv = parseIv(metadata.keyInfo.iv, metadata.mediaSequence + index);
+        try {
+          data = await crypto.subtle.decrypt({ name: 'AES-CBC', iv }, cryptoKey, data);
+        } catch (error) {
+          throw new Error(`Ошибка расшифровки сегмента ${index + 1}: ${error.message}`);
+        }
+      }
+
+      const byteView = new Uint8Array(data);
+      segmentBuffers.push(byteView);
+      totalSize += byteView.byteLength;
+
+      if ((index + 1) % 20 === 0 || index === metadata.segments.length - 1) {
+        State.logLesson(`Загружено ${index + 1}/${metadata.segments.length} сегментов`);
+      }
+    }
+
+    const merged = new Uint8Array(totalSize);
+    let offset = 0;
+    for (const buffer of segmentBuffers) {
+      merged.set(buffer, offset);
+      offset += buffer.byteLength;
+    }
+
+    await Downloads.saveFile({
+      filename: `${mediaFolder}/out.mp4`,
+      contents: merged,
+      mime: 'video/mp4',
+    });
+    State.logLesson('Файл out.mp4 сохранен');
   }
 
   async function downloadDirectMedia(mediaFolder, media) {
